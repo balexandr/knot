@@ -1,0 +1,6497 @@
+{
+ "OUT": [
+  "ACT",
+  "BLACK",
+  "BLOW",
+  "BRANCH",
+  "BREAK",
+  "BURN",
+  "CAMP",
+  "CAST",
+  "CHECK",
+  "COOK",
+  "COP",
+  "CUT",
+  "DROP",
+  "FALL",
+  "FOLD",
+  "HAND",
+  "HIDE",
+  "HOLD",
+  "LAY",
+  "LOCK",
+  "LOOK",
+  "MOVE",
+  "PRINT",
+  "READ",
+  "SHOUT",
+  "STAKE",
+  "STRIKE",
+  "TAKE",
+  "TIME",
+  "TURN",
+  "WALK",
+  "WASH",
+  "WHITE",
+  "WORK",
+  "WORN",
+  "ZONE"
+ ],
+ "LIFE": [
+  "AFTER",
+  "NIGHT",
+  "SHELF",
+  "STILL",
+  "WILD"
+ ],
+ "MATH": [
+  "AFTER"
+ ],
+ "NOON": [
+  "AFTER",
+  "HIGH"
+ ],
+ "TASTE": [
+  "AFTER"
+ ],
+ "THOUGHT": [
+  "AFTER"
+ ],
+ "GROUP": [
+  "AGE"
+ ],
+ "LESS": [
+  "AGE",
+  "SLEEVE",
+  "TIME"
+ ],
+ "STATION": [
+  "AID",
+  "POLICE",
+  "RADIO",
+  "SERVICE",
+  "SPACE",
+  "SUBWAY",
+  "TRAIN"
+ ],
+ "BAG": [
+  "AIR",
+  "BEAN",
+  "BROWN",
+  "CARPET",
+  "DOGGY",
+  "FEED",
+  "GOLF",
+  "GOODY",
+  "GYM",
+  "HAND",
+  "MONEY",
+  "PRETZEL",
+  "PUNCHING",
+  "SADDLE",
+  "SAND",
+  "SCHOOL",
+  "SHOULDER",
+  "SLEEPING",
+  "TEA",
+  "TRASH"
+ ],
+ "BORNE": [
+  "AIR"
+ ],
+ "BRUSH": [
+  "AIR",
+  "BACK",
+  "HAIR",
+  "NAIL",
+  "PAINT",
+  "SCRUB",
+  "TOOTH"
+ ],
+ "CRAFT": [
+  "AIR",
+  "SPACE",
+  "STAGE",
+  "WITCH"
+ ],
+ "FARE": [
+  "AIR",
+  "CAR"
+ ],
+ "FIELD": [
+  "AIR",
+  "BACK",
+  "BATTLE",
+  "CENTER",
+  "CORN",
+  "FORCE",
+  "MINE",
+  "OIL",
+  "OUT",
+  "POPPY",
+  "WHEAT"
+ ],
+ "FLOW": [
+  "AIR",
+  "OVER"
+ ],
+ "GUITAR": [
+  "AIR",
+  "BASS"
+ ],
+ "HEAD": [
+  "AIR",
+  "ARROW",
+  "BED",
+  "BLOCK",
+  "BONE",
+  "EGG",
+  "FIGURE",
+  "HAMMER",
+  "HOT",
+  "KNUCKLE",
+  "OVER",
+  "PIN",
+  "PUMPKIN",
+  "RED",
+  "SHOWER",
+  "TRAIL",
+  "WAR"
+ ],
+ "LINE": [
+  "AIR",
+  "BASE",
+  "BASS",
+  "BEE",
+  "BLOOD",
+  "BOTTOM",
+  "BREAD",
+  "BUS",
+  "BY",
+  "CHALK",
+  "CLOTHES",
+  "COAST",
+  "DATE",
+  "DEAD",
+  "FINISH",
+  "FLAT",
+  "FRONT",
+  "GOAL",
+  "GUIDE",
+  "HAIR",
+  "HEAD",
+  "LAND",
+  "LIFE",
+  "NECK",
+  "OFF",
+  "OUT",
+  "PARTY",
+  "PICKUP",
+  "PIPE",
+  "PUNCH",
+  "SHORE",
+  "SIDE",
+  "SKY",
+  "START",
+  "STORY",
+  "STREAM",
+  "TAG",
+  "TIMBER",
+  "TIME",
+  "TOUCH",
+  "TREE",
+  "TRUNK",
+  "UNDER",
+  "WATER",
+  "ZIP"
+ ],
+ "MAIL": [
+  "AIR",
+  "BLACK",
+  "CHAIN",
+  "FAN",
+  "SNAIL",
+  "VOICE"
+ ],
+ "PLANE": [
+  "AIR",
+  "PAPER",
+  "SEA",
+  "WAR"
+ ],
+ "PORT": [
+  "AIR",
+  "CAR",
+  "PASS",
+  "SEA"
+ ],
+ "SHIP": [
+  "AIR",
+  "BATTLE",
+  "FLAG",
+  "GHOST",
+  "MOTHER",
+  "PIRATE",
+  "ROCKET",
+  "SPACE",
+  "STAR",
+  "STEAM",
+  "WAR"
+ ],
+ "TIGHT": [
+  "AIR",
+  "SKIN"
+ ],
+ "WAVE": [
+  "AIR",
+  "BRAIN",
+  "HEAT",
+  "MICRO",
+  "NEW",
+  "RADIO",
+  "SHOCK",
+  "TIDAL"
+ ],
+ "WAY": [
+  "AIR",
+  "ALLEY",
+  "ARCH",
+  "BELT",
+  "DOOR",
+  "DRIVE",
+  "FAIR",
+  "FREE",
+  "GANG",
+  "GATE",
+  "HALL",
+  "HATCH",
+  "HIGH",
+  "MID",
+  "PARK",
+  "PATH",
+  "RAIL",
+  "RIGHT",
+  "ROAD",
+  "RUN",
+  "STAIR",
+  "SUB",
+  "WALK",
+  "WATER"
+ ],
+ "BELL": [
+  "ALARM",
+  "BAR",
+  "BLUE",
+  "COW",
+  "DINNER",
+  "DOOR",
+  "DUMB",
+  "JINGLE",
+  "WEDDING"
+ ],
+ "CLOCK": [
+  "ALARM",
+  "BIOLOGICAL",
+  "BODY",
+  "CUCKOO",
+  "GRANDFATHER",
+  "SHOT",
+  "STOP"
+ ],
+ "CAT": [
+  "ALLEY",
+  "BOB",
+  "COPY",
+  "FAT",
+  "SCAREDY",
+  "TOM",
+  "WILD"
+ ],
+ "OOP": [
+  "ALLEY"
+ ],
+ "MAN": [
+  "ANCHOR",
+  "BEST",
+  "CAVE",
+  "CHAIR",
+  "DOOR",
+  "FIRE",
+  "FRESH",
+  "IRON",
+  "MAIL",
+  "MIDDLE",
+  "MILK",
+  "POLICE",
+  "POST",
+  "SNOW",
+  "STRAW",
+  "TIN",
+  "WEATHER",
+  "WING",
+  "WORK"
+ ],
+ "FISH": [
+  "ANGEL",
+  "BLOW",
+  "CAT",
+  "GOLD",
+  "JELLY",
+  "SHELL",
+  "STAR",
+  "SWORD",
+  "TUNA",
+  "WHITE"
+ ],
+ "FOOD": [
+  "ANGEL",
+  "BABY",
+  "CAT",
+  "DOG",
+  "FAST",
+  "FINGER",
+  "FISH",
+  "JUNK",
+  "PLANT",
+  "SEA"
+ ],
+ "HAIR": [
+  "ANGEL"
+ ],
+ "FARM": [
+  "ANIMAL",
+  "ANT",
+  "DAIRY",
+  "FISH",
+  "SERVER",
+  "WIND"
+ ],
+ "KINGDOM": [
+  "ANIMAL"
+ ],
+ "EATER": [
+  "ANT"
+ ],
+ "HILL": [
+  "ANT",
+  "DOWN",
+  "FOOT",
+  "MOLE",
+  "UP"
+ ],
+ "CIDER": [
+  "APPLE"
+ ],
+ "JACK": [
+  "APPLE",
+  "BLACK",
+  "CAR",
+  "FLAP",
+  "JUMPING",
+  "LUMBER",
+  "UNION"
+ ],
+ "PIE": [
+  "APPLE",
+  "CHERRY",
+  "CREAM",
+  "CUTIE",
+  "HUMBLE",
+  "MUD",
+  "POT",
+  "PUMPKIN"
+ ],
+ "SAUCE": [
+  "APPLE",
+  "CHEESE",
+  "HOT",
+  "SECRET",
+  "SOY",
+  "TOMATO"
+ ],
+ "TREE": [
+  "APPLE",
+  "CHRISTMAS",
+  "COCONUT",
+  "FAMILY",
+  "GUM",
+  "LEMON",
+  "MAPLE",
+  "MONEY",
+  "OAK",
+  "PALM",
+  "PEACH",
+  "PINE",
+  "PLUM",
+  "SHOE",
+  "WILLOW"
+ ],
+ "STRING": [
+  "APRON",
+  "DRAW",
+  "GUITAR",
+  "HAM",
+  "HEART",
+  "KITE",
+  "SHOE",
+  "VIOLIN"
+ ],
+ "ENEMY": [
+  "ARCH"
+ ],
+ "RIVAL": [
+  "ARCH"
+ ],
+ "BAND": [
+  "ARM",
+  "BOY",
+  "BRASS",
+  "GIRL",
+  "HAIR",
+  "HEAD",
+  "JAZZ",
+  "MARCHING",
+  "ROCK",
+  "RUBBER",
+  "SWEAT",
+  "WATCH",
+  "WEDDING",
+  "WRIST"
+ ],
+ "CHAIR": [
+  "ARM",
+  "DECK",
+  "ELECTRIC",
+  "HIGH",
+  "OFFICE",
+  "ROCKING",
+  "WHEEL"
+ ],
+ "LOCK": [
+  "AIR",
+  "ARM",
+  "DEAD",
+  "GRID",
+  "HEAD",
+  "PAD"
+ ],
+ "PIT": [
+  "ARM",
+  "FIRE",
+  "PEACH",
+  "TAR"
+ ],
+ "REST": [
+  "ARM",
+  "BACK",
+  "FOOT",
+  "HEAD"
+ ],
+ "WRESTLING": [
+  "ARM"
+ ],
+ "ROOT": [
+  "ARROW",
+  "GINGER",
+  "UP"
+ ],
+ "CLASS": [
+  "ART",
+  "BUSINESS",
+  "ECONOMY",
+  "FIRST",
+  "GYM",
+  "MASTER",
+  "MIDDLE",
+  "WORLD"
+ ],
+ "DEALER": [
+  "ART"
+ ],
+ "GALLERY": [
+  "ART",
+  "PEANUT"
+ ],
+ "WORK": [
+  "ART",
+  "BODY",
+  "BRICK",
+  "CLOCK",
+  "COURSE",
+  "FIELD",
+  "FIRE",
+  "FOOT",
+  "FRAME",
+  "GROUND",
+  "GUESS",
+  "HOME",
+  "HOUSE",
+  "MILL",
+  "NEEDLE",
+  "NET",
+  "OVER",
+  "PAPER",
+  "PATCH",
+  "PIECE",
+  "ROAD",
+  "SCHOOL",
+  "TEAM",
+  "WAX",
+  "WOOD"
+ ],
+ "FACE": [
+  "ABOUT",
+  "BABY",
+  "CLOCK",
+  "GAME",
+  "POKER",
+  "STRAIGHT",
+  "TYPE"
+ ],
+ "SHOWER": [
+  "BABY",
+  "BRIDAL",
+  "METEOR",
+  "RAIN"
+ ],
+ "SITTER": [
+  "BABY",
+  "DOG"
+ ],
+ "STEP": [
+  "BABY",
+  "DOOR",
+  "FOOT",
+  "OVER",
+  "SIDE"
+ ],
+ "TOOTH": [
+  "BABY",
+  "SWEET",
+  "WISDOM"
+ ],
+ "ACHE": [
+  "BACK",
+  "BELLY",
+  "EAR",
+  "HEAD",
+  "HEART",
+  "STOMACH",
+  "TOOTH"
+ ],
+ "BEAT": [
+  "BACK",
+  "BROW",
+  "DRUM",
+  "HEART",
+  "OFF"
+ ],
+ "BOARD": [
+  "BACK",
+  "BASE",
+  "BILL",
+  "BLACK",
+  "CARD",
+  "CHALK",
+  "CHEESE",
+  "CHESS",
+  "CHIP",
+  "CLIP",
+  "CUP",
+  "DART",
+  "DASH",
+  "FLOOR",
+  "HEAD",
+  "KEY",
+  "MOTHER",
+  "OUT",
+  "OVER",
+  "PADDLE",
+  "PASTE",
+  "PEG",
+  "PLASTER",
+  "SCORE",
+  "SKATE",
+  "SNOW",
+  "SPRING",
+  "STORY",
+  "SURF",
+  "WASH",
+  "WHITE"
+ ],
+ "BONE": [
+  "BACK",
+  "CHEEK",
+  "COLLAR",
+  "FISH",
+  "FUNNY",
+  "JAW",
+  "TAIL",
+  "WISH"
+ ],
+ "BURNER": [
+  "BACK"
+ ],
+ "COUNTRY": [
+  "BACK",
+  "CROSS"
+ ],
+ "COURT": [
+  "BACK",
+  "CENTER",
+  "FOOD",
+  "HIGH",
+  "KANGAROO",
+  "SUPREME",
+  "TENNIS"
+ ],
+ "DOOR": [
+  "BACK",
+  "BARN",
+  "CELLAR",
+  "CLOSET",
+  "FRONT",
+  "GARAGE",
+  "IN",
+  "NEXT",
+  "OUT",
+  "REVOLVING",
+  "SCREEN",
+  "SLIDING",
+  "STAGE",
+  "STORM",
+  "TRAP",
+  "VAULT"
+ ],
+ "DRAFT": [
+  "BACK",
+  "OVER",
+  "UP"
+ ],
+ "DROP": [
+  "BACK",
+  "DEW",
+  "GUM",
+  "LEMON",
+  "NAME",
+  "RAIN"
+ ],
+ "FILL": [
+  "BACK",
+  "LAND"
+ ],
+ "FIRE": [
+  "BACK",
+  "BRUSH",
+  "BUSH",
+  "CAMP",
+  "CANNON",
+  "CROSS",
+  "FOREST",
+  "GRASS",
+  "GUN",
+  "WILD"
+ ],
+ "FLIP": [
+  "BACK",
+  "COIN"
+ ],
+ "GROUND": [
+  "BACK",
+  "BATTLE",
+  "CAMP",
+  "COFFEE",
+  "FAIR",
+  "PLAY",
+  "UNDER"
+ ],
+ "HAND": [
+  "BACK",
+  "DECK",
+  "FIRST",
+  "FREE",
+  "HOUR",
+  "LONG",
+  "RANCH",
+  "RIGHT",
+  "SECOND",
+  "STAGE",
+  "UNDER"
+ ],
+ "HOE": [
+  "BACK"
+ ],
+ "LASH": [
+  "BACK",
+  "EYE"
+ ],
+ "LIGHT": [
+  "BACK",
+  "BRAKE",
+  "CANDLE",
+  "CHRISTMAS",
+  "DAY",
+  "FLASH",
+  "FLOOD",
+  "GREEN",
+  "HEAD",
+  "HIGH",
+  "LIME",
+  "MOON",
+  "NIGHT",
+  "PORCH",
+  "SEARCH",
+  "SKY",
+  "SPOT",
+  "STAGE",
+  "STAR",
+  "STOP",
+  "STREET",
+  "SUN",
+  "TAIL",
+  "TORCH",
+  "TRAFFIC"
+ ],
+ "LIT": [
+  "BACK",
+  "MOON"
+ ],
+ "LOG": [
+  "BACK"
+ ],
+ "ORDER": [
+  "BACK",
+  "MONEY"
+ ],
+ "PACK": [
+  "BACK",
+  "FANNY",
+  "ICE",
+  "JET",
+  "SIX",
+  "WOLF"
+ ],
+ "PAIN": [
+  "BACK"
+ ],
+ "PEDAL": [
+  "BACK"
+ ],
+ "PORCH": [
+  "BACK",
+  "FRONT"
+ ],
+ "ROOM": [
+  "BACK",
+  "BALL",
+  "BATH",
+  "BED",
+  "BOARD",
+  "CHAT",
+  "CLASS",
+  "CLEAN",
+  "COAT",
+  "COURT",
+  "DARK",
+  "DINING",
+  "ELBOW",
+  "ENGINE",
+  "ESCAPE",
+  "GREEN",
+  "GUEST",
+  "HEAD",
+  "HOME",
+  "LAUNDRY",
+  "LEG",
+  "LIVING",
+  "LOCKER",
+  "LUNCH",
+  "MAIL",
+  "MEETING",
+  "MUD",
+  "NEWS",
+  "PLAY",
+  "POOL",
+  "POWDER",
+  "REST",
+  "SCHOOL",
+  "SHOW",
+  "STAFF",
+  "STEAM",
+  "STOCK",
+  "STORE",
+  "SUN",
+  "TEA",
+  "TROPHY",
+  "WAITING",
+  "WASH",
+  "WEIGHT",
+  "WORK"
+ ],
+ "SEAT": [
+  "BACK",
+  "BOX",
+  "BUCKET",
+  "CAR",
+  "FRONT",
+  "HOT",
+  "LOVE",
+  "WINDOW"
+ ],
+ "SIDE": [
+  "BACK",
+  "BED",
+  "BLIND",
+  "CLIFF",
+  "COUNTRY",
+  "CURB",
+  "DOWN",
+  "FIRE",
+  "FLIP",
+  "HILL",
+  "IN",
+  "LAKE",
+  "MOUNTAIN",
+  "OFF",
+  "OUT",
+  "POOL",
+  "RING",
+  "RIVER",
+  "ROAD",
+  "SEA",
+  "UP",
+  "WAY"
+ ],
+ "SLIDE": [
+  "BACK",
+  "LAND",
+  "MUD",
+  "ROCK",
+  "WATER"
+ ],
+ "SPACE": [
+  "AIR",
+  "BACK",
+  "BREATHING",
+  "CLOSET",
+  "CRAWL",
+  "DEEP",
+  "HEAD",
+  "OUTER",
+  "PARKING",
+  "WORK"
+ ],
+ "SPIN": [
+  "BACK",
+  "TAIL",
+  "TOP"
+ ],
+ "STAB": [
+  "BACK"
+ ],
+ "STAGE": [
+  "BACK",
+  "CENTER",
+  "OFF",
+  "ON"
+ ],
+ "STITCH": [
+  "BACK",
+  "CROSS"
+ ],
+ "STOP": [
+  "BACK",
+  "BUS",
+  "DOOR",
+  "FULL",
+  "PIT",
+  "TRAFFIC",
+  "TRUCK",
+  "WHISTLE"
+ ],
+ "STORY": [
+  "BACK",
+  "COVER",
+  "GHOST",
+  "LOVE"
+ ],
+ "STREET": [
+  "BACK",
+  "MAIN",
+  "WALL"
+ ],
+ "STRETCH": [
+  "BACK",
+  "HOME"
+ ],
+ "STROKE": [
+  "BACK",
+  "BRUSH",
+  "BUTTERFLY",
+  "HEAT",
+  "SUN"
+ ],
+ "SWING": [
+  "BACK",
+  "GOLF",
+  "MOOD",
+  "PORCH",
+  "ROPE",
+  "TIRE"
+ ],
+ "TALK": [
+  "BACK",
+  "PILLOW",
+  "SHOP",
+  "SWEET",
+  "TRASH"
+ ],
+ "TRACK": [
+  "BACK",
+  "OFF",
+  "RACE",
+  "SOUND",
+  "TRAIN"
+ ],
+ "UP": [
+  "BACK",
+  "BATTER",
+  "BUCKLE",
+  "CHECK",
+  "CLEAN",
+  "CLOSE",
+  "COVER",
+  "FLARE",
+  "FOLLOW",
+  "GROWN",
+  "HOLD",
+  "LACE",
+  "LAY",
+  "LINE",
+  "LOCK",
+  "LOOK",
+  "MADE",
+  "MAKE",
+  "MARK",
+  "MATCH",
+  "MEASURE",
+  "MIX",
+  "PICK",
+  "PILE",
+  "POP",
+  "PULL",
+  "RISE",
+  "SET",
+  "SHAKE",
+  "SHAPE",
+  "SIGN",
+  "SIZE",
+  "STACK",
+  "STAND",
+  "START",
+  "STICK",
+  "TOSS",
+  "WARM",
+  "WIND"
+ ],
+ "WASH": [
+  "BACK",
+  "BRAIN",
+  "CAR",
+  "HOG",
+  "MOUTH",
+  "WHITE"
+ ],
+ "WATER": [
+  "BACK",
+  "BATH",
+  "COCONUT",
+  "DISH",
+  "FLOOD",
+  "HOLY",
+  "RAIN",
+  "SALT",
+  "SEA",
+  "SODA",
+  "SPRING",
+  "TAP",
+  "UNDER",
+  "WHITE"
+ ],
+ "WOODS": [
+  "BACK"
+ ],
+ "YARD": [
+  "BACK",
+  "BARN",
+  "COURT",
+  "FARM",
+  "GRAVE",
+  "JUNK",
+  "SCHOOL",
+  "SCRAP",
+  "SHIP",
+  "TRAIN",
+  "VINE"
+ ],
+ "PIPE": [
+  "BAG",
+  "DRAIN",
+  "PEACE",
+  "TAIL",
+  "WATER",
+  "WIND"
+ ],
+ "SHOP": [
+  "BAIT",
+  "BARBER",
+  "BEAUTY",
+  "BODY",
+  "CAKE",
+  "CHOP",
+  "COFFEE",
+  "DONUT",
+  "FLOWER",
+  "GIFT",
+  "MACHINE",
+  "PAWN",
+  "SURF",
+  "SWEAT",
+  "THRIFT",
+  "WINDOW",
+  "WOOD",
+  "WORK"
+ ],
+ "SALE": [
+  "BAKE",
+  "GARAGE",
+  "WHOLE"
+ ],
+ "PARK": [
+  "AMUSEMENT",
+  "BALL",
+  "CAR",
+  "SKATE",
+  "STATE",
+  "THEME",
+  "TRAILER",
+  "WATER"
+ ],
+ "POINT": [
+  "BALL",
+  "BROWNIE",
+  "CHECK",
+  "FLASH",
+  "GAME",
+  "GUN",
+  "KNIFE",
+  "MATCH",
+  "NEEDLE",
+  "PIN",
+  "STAND",
+  "VIEW"
+ ],
+ "ANIMAL": [
+  "BALLOON",
+  "PARTY"
+ ],
+ "BOX": [
+  "BALLOT",
+  "BEAT",
+  "BREAD",
+  "BREAKER",
+  "CHATTER",
+  "DROP",
+  "GEAR",
+  "GLOVE",
+  "ICE",
+  "IN",
+  "JUICE",
+  "JUKE",
+  "LETTER",
+  "LUNCH",
+  "MAIL",
+  "MATCH",
+  "MUSIC",
+  "PILL",
+  "PIZZA",
+  "PRESS",
+  "SAND",
+  "SHOE",
+  "SOAP",
+  "TOOL",
+  "TOY",
+  "WINDOW"
+ ],
+ "BOAT": [
+  "BANANA",
+  "BASS",
+  "DRAGON",
+  "DREAM",
+  "FERRY",
+  "GRAVY",
+  "HOUSE",
+  "LIFE",
+  "MOTOR",
+  "PADDLE",
+  "RIVER",
+  "ROW",
+  "SAIL",
+  "SHOW",
+  "SPEED",
+  "STEAM",
+  "TUG"
+ ],
+ "BREAD": [
+  "BANANA",
+  "CORN",
+  "FLAT",
+  "GARLIC",
+  "GINGER",
+  "SHORT",
+  "SODA",
+  "WHITE"
+ ],
+ "PEEL": [
+  "BANANA",
+  "POTATO"
+ ],
+ "REPUBLIC": [
+  "BANANA"
+ ],
+ "SPLIT": [
+  "BANANA"
+ ],
+ "AID": [
+  "BAND",
+  "FIRST"
+ ],
+ "STAND": [
+  "BAND",
+  "CAKE",
+  "FARM",
+  "GRAND",
+  "HAND",
+  "HEAD",
+  "KEG",
+  "MUSIC",
+  "NEWS",
+  "NIGHT",
+  "TAXI",
+  "UMBRELLA"
+ ],
+ "WAGON": [
+  "BAND",
+  "PADDY",
+  "STATION"
+ ],
+ "WIDTH": [
+  "BAND"
+ ],
+ "ACCOUNT": [
+  "BANK"
+ ],
+ "CARD": [
+  "BANK",
+  "BIRTHDAY",
+  "BUSINESS",
+  "CHRISTMAS",
+  "CREDIT",
+  "FLASH",
+  "GIFT",
+  "GREEN",
+  "HOLIDAY",
+  "LIBRARY",
+  "NOTE",
+  "POST",
+  "PUNCH",
+  "REPORT",
+  "SCORE",
+  "SCRATCH",
+  "WILD"
+ ],
+ "HOLIDAY": [
+  "BANK"
+ ],
+ "NOTE": [
+  "BANK",
+  "BLUE",
+  "FOOT",
+  "KEY",
+  "LOVE"
+ ],
+ "ROBBER": [
+  "BANK"
+ ],
+ "ROLL": [
+  "BANK",
+  "BARREL",
+  "CINNAMON",
+  "DICE",
+  "DRUM",
+  "EGG",
+  "HONOR",
+  "JELLY",
+  "LOBSTER",
+  "SPRING",
+  "TOILET"
+ ],
+ "SHOT": [
+  "BANK",
+  "BIG",
+  "BLOOD",
+  "CHEAP",
+  "CHIP",
+  "EAR",
+  "GUN",
+  "HOT",
+  "JUMP",
+  "LONG",
+  "MUG",
+  "PARTING",
+  "SCREEN",
+  "SLING",
+  "SNAP",
+  "TRICK"
+ ],
+ "TELLER": [
+  "BANK",
+  "FORTUNE",
+  "STORY"
+ ],
+ "VAULT": [
+  "BANK",
+  "POLE"
+ ],
+ "CODE": [
+  "AREA",
+  "BAR",
+  "DRESS",
+  "MORSE",
+  "SECRET",
+  "ZIP"
+ ],
+ "MAID": [
+  "BAR",
+  "CHAMBER",
+  "MILK"
+ ],
+ "STOOL": [
+  "BAR",
+  "FOOT",
+  "STEP",
+  "TOAD"
+ ],
+ "TAB": [
+  "BAR"
+ ],
+ "TENDER": [
+  "BAR"
+ ],
+ "WIRE": [
+  "BARB",
+  "HARD",
+  "HAY",
+  "HIGH",
+  "LIVE",
+  "TRIP"
+ ],
+ "FOOT": [
+  "BARE",
+  "BIG",
+  "CLUB",
+  "FLAT",
+  "LEAD",
+  "RABBIT"
+ ],
+ "BEETLE": [
+  "BARK"
+ ],
+ "DANCE": [
+  "BARN",
+  "BELLY",
+  "BREAK",
+  "LINE",
+  "RAIN",
+  "SALSA",
+  "SLOW",
+  "SQUARE",
+  "TAP"
+ ],
+ "OWL": [
+  "BARN",
+  "NIGHT",
+  "SCREECH"
+ ],
+ "BALL": [
+  "BASE",
+  "BASKET",
+  "BEACH",
+  "BOWLING",
+  "CANNON",
+  "COTTON",
+  "CUE",
+  "CURVE",
+  "DODGE",
+  "EYE",
+  "FAST",
+  "FIRE",
+  "FOOT",
+  "FOUL",
+  "GOLF",
+  "HAIR",
+  "HAND",
+  "HARD",
+  "KETTLE",
+  "KNUCKLE",
+  "MEAT",
+  "MIRROR",
+  "MOTH",
+  "ODD",
+  "PAINT",
+  "PIN",
+  "PUFF",
+  "RACQUET",
+  "SCREW",
+  "SLIME",
+  "SNOW",
+  "SOFT",
+  "TEE",
+  "TENNIS",
+  "VOLLEY"
+ ],
+ "CAMP": [
+  "BAND",
+  "BASE",
+  "BOOT",
+  "DAY",
+  "SPACE",
+  "SUMMER"
+ ],
+ "DRUM": [
+  "BASS",
+  "EAR",
+  "KETTLE",
+  "OIL",
+  "SNARE",
+  "STEEL"
+ ],
+ "CAVE": [
+  "BAT",
+  "MAN"
+ ],
+ "WING": [
+  "BAT",
+  "BUFFALO",
+  "CHICKEN"
+ ],
+ "HOUSE": [
+  "BATH",
+  "BEACH",
+  "BIRD",
+  "BOARDING",
+  "BOAT",
+  "BRICK",
+  "CLUB",
+  "COFFEE",
+  "COURT",
+  "DOG",
+  "DOLL",
+  "FARM",
+  "FIELD",
+  "FIRE",
+  "FULL",
+  "GATE",
+  "GLASS",
+  "GREEN",
+  "GUEST",
+  "HAUNTED",
+  "HOT",
+  "LAKE",
+  "LIGHT",
+  "OPERA",
+  "OUT",
+  "PENT",
+  "PLAY",
+  "POWER",
+  "RANCH",
+  "SCHOOL",
+  "STEAK",
+  "SUMMER",
+  "TOWN",
+  "TREE",
+  "WARE"
+ ],
+ "MAT": [
+  "BATH",
+  "DOOR",
+  "FLOOR",
+  "MOUSE",
+  "PLACE",
+  "WELCOME",
+  "YOGA"
+ ],
+ "ROBE": [
+  "BATH"
+ ],
+ "TUB": [
+  "BATH",
+  "WASH"
+ ],
+ "AXE": [
+  "BATTLE",
+  "PICK"
+ ],
+ "CRY": [
+  "BATTLE",
+  "OUT",
+  "WAR"
+ ],
+ "LEAF": [
+  "BAY",
+  "FIG",
+  "GOLD",
+  "LOOSE",
+  "MAPLE",
+  "TEA"
+ ],
+ "WINDOW": [
+  "BAY",
+  "SHOP"
+ ],
+ "BUM": [
+  "BEACH"
+ ],
+ "COMBER": [
+  "BEACH"
+ ],
+ "FRONT": [
+  "BEACH",
+  "COLD",
+  "FORE",
+  "LAKE",
+  "OCEAN",
+  "RIVER",
+  "STORE",
+  "WATER"
+ ],
+ "TOWEL": [
+  "BEACH",
+  "DISH",
+  "PAPER"
+ ],
+ "UMBRELLA": [
+  "BEACH"
+ ],
+ "WEAR": [
+  "BEACH",
+  "FOOT",
+  "SWIM",
+  "UNDER"
+ ],
+ "POLE": [
+  "BEAN",
+  "FLAG",
+  "TENT"
+ ],
+ "STALK": [
+  "BEAN",
+  "CORN"
+ ],
+ "CLAW": [
+  "BEAR",
+  "LOBSTER"
+ ],
+ "CUB": [
+  "BEAR"
+ ],
+ "HUG": [
+  "BEAR"
+ ],
+ "SKIN": [
+  "BANANA",
+  "BEAR",
+  "PIG",
+  "POTATO",
+  "SNAKE",
+  "THIN"
+ ],
+ "TRAP": [
+  "BEAR",
+  "BOOBY",
+  "FLY",
+  "LOBSTER",
+  "MOUSE",
+  "RAT",
+  "SAND",
+  "SPEED",
+  "TOURIST"
+ ],
+ "DOWN": [
+  "BEAT",
+  "BREAK",
+  "COUNT",
+  "FACE",
+  "HUNT",
+  "LOCK",
+  "MARK",
+  "MELT",
+  "SHAKE",
+  "SHOW",
+  "SHUT",
+  "SLOW",
+  "SUN",
+  "TAKE",
+  "TIE",
+  "TOUCH"
+ ],
+ "MARK": [
+  "BEAUTY",
+  "BENCH",
+  "BIRTH",
+  "BOOK",
+  "CHECK",
+  "EAR",
+  "HALL",
+  "LAND",
+  "POST",
+  "QUESTION",
+  "SKID",
+  "TRADE",
+  "WATER"
+ ],
+ "QUEEN": [
+  "BEAUTY",
+  "DRAG",
+  "DRAMA",
+  "PROM"
+ ],
+ "SLEEP": [
+  "BEAUTY"
+ ],
+ "ROCK": [
+  "ACID",
+  "BED",
+  "CLASSIC",
+  "HARD",
+  "MOON",
+  "PUNK"
+ ],
+ "SHEET": [
+  "BALANCE",
+  "BED",
+  "CHEAT",
+  "COOKIE",
+  "DRYER",
+  "FACT",
+  "SPREAD"
+ ],
+ "SPREAD": [
+  "BED"
+ ],
+ "TIME": [
+  "BATH",
+  "BED",
+  "DAY",
+  "DOWN",
+  "FULL",
+  "HALF",
+  "LIFE",
+  "LUNCH",
+  "MEAL",
+  "NAP",
+  "NIGHT",
+  "NOON",
+  "OVER",
+  "PART",
+  "PLAY",
+  "PRIME",
+  "SCREEN",
+  "SHOW",
+  "SPRING",
+  "STORY",
+  "SUMMER",
+  "TEA",
+  "TEE",
+  "WINTER"
+ ],
+ "HIVE": [
+  "BEE"
+ ],
+ "KEEPER": [
+  "BEE",
+  "GAME",
+  "GOAL",
+  "SHOP",
+  "STORE",
+  "TIME"
+ ],
+ "STING": [
+  "BEE"
+ ],
+ "BELLY": [
+  "BEER",
+  "POT"
+ ],
+ "GARDEN": [
+  "BEER",
+  "KITCHEN",
+  "ROCK",
+  "ROOF",
+  "ROSE",
+  "ZEN"
+ ],
+ "PONG": [
+  "BEER"
+ ],
+ "BOY": [
+  "ALTAR",
+  "BELL",
+  "BUS",
+  "COW",
+  "PAPER",
+  "POSTER",
+  "SCHOOL",
+  "TOM"
+ ],
+ "FLOWER": [
+  "BELL",
+  "CORN",
+  "SUN",
+  "WALL",
+  "WILD"
+ ],
+ "HOP": [
+  "BELL",
+  "BUNNY"
+ ],
+ "JAR": [
+  "BELL",
+  "COOKIE",
+  "MASON",
+  "TIP"
+ ],
+ "PEPPER": [
+  "BELL"
+ ],
+ "TOWER": [
+  "BELL",
+  "CLOCK",
+  "CONTROL",
+  "IVORY",
+  "WATCH",
+  "WATER"
+ ],
+ "BUTTON": [
+  "BELLY"
+ ],
+ "FLOP": [
+  "BELLY",
+  "FLIP"
+ ],
+ "BUCKLE": [
+  "BELT"
+ ],
+ "LOOP": [
+  "BELT"
+ ],
+ "PRESS": [
+  "BENCH",
+  "DRILL",
+  "LETTER"
+ ],
+ "WARMER": [
+  "BENCH"
+ ],
+ "PICKER": [
+  "BERRY"
+ ],
+ "RACK": [
+  "BIKE",
+  "COAT",
+  "LUGGAGE",
+  "ROOF",
+  "SPICE",
+  "TOWEL",
+  "WINE"
+ ],
+ "FOLD": [
+  "BILL",
+  "BLIND",
+  "CENTER"
+ ],
+ "BARK": [
+  "BIRCH"
+ ],
+ "BATH": [
+  "BIRD",
+  "BUBBLE",
+  "MUD",
+  "SPONGE",
+  "STEAM",
+  "SUN"
+ ],
+ "BRAIN": [
+  "BIRD",
+  "FEATHER"
+ ],
+ "CAGE": [
+  "BIRD"
+ ],
+ "SEED": [
+  "BIRD",
+  "GRAPE",
+  "POPPY",
+  "PUMPKIN"
+ ],
+ "DAY": [
+  "BIRTH",
+  "FIELD",
+  "GAME",
+  "GROUNDHOG",
+  "MID",
+  "PAY",
+  "PICTURE",
+  "SNOW",
+  "SUN",
+  "WEEK"
+ ],
+ "PLACE": [
+  "BIRTH",
+  "FIRE",
+  "HIDING",
+  "MARKET",
+  "MEETING",
+  "WORK"
+ ],
+ "RATE": [
+  "BIRTH"
+ ],
+ "RIGHT": [
+  "BIRTH",
+  "COPY",
+  "UP"
+ ],
+ "STONE": [
+  "BIRTH",
+  "CORNER",
+  "GALL",
+  "GEM",
+  "GRAVE",
+  "HAIL",
+  "HEAD",
+  "KEY",
+  "KIDNEY",
+  "LIME",
+  "MILE",
+  "MILL",
+  "SAND",
+  "STEPPING",
+  "TOMB",
+  "TOUCH"
+ ],
+ "TIN": [
+  "BISCUIT",
+  "MUFFIN"
+ ],
+ "COIN": [
+  "BIT"
+ ],
+ "PART": [
+  "BIT"
+ ],
+ "SIZE": [
+  "BITE",
+  "DOWN",
+  "KING",
+  "POCKET",
+  "QUEEN"
+ ],
+ "BELT": [
+  "ASTEROID",
+  "BLACK",
+  "CONVEYOR",
+  "COTTON",
+  "GREEN",
+  "RUST",
+  "SAFETY",
+  "SEAT",
+  "TOOL"
+ ],
+ "BERRY": [
+  "BLACK",
+  "BLUE",
+  "GOOSE",
+  "STRAW"
+ ],
+ "BIRD": [
+  "BLACK",
+  "BLUE",
+  "EARLY",
+  "HUMMING",
+  "JAIL",
+  "LADY",
+  "LOVE",
+  "MOCKING",
+  "SNOW",
+  "SONG",
+  "THUNDER"
+ ],
+ "CHERRY": [
+  "BLACK"
+ ],
+ "DIAMOND": [
+  "BLACK"
+ ],
+ "LIST": [
+  "BLACK",
+  "BUCKET",
+  "CHECK",
+  "GUEST",
+  "LAUNDRY",
+  "PLAY",
+  "WISH"
+ ],
+ "MAGIC": [
+  "BLACK"
+ ],
+ "MARKET": [
+  "BLACK",
+  "FLEA"
+ ],
+ "SHEEP": [
+  "BLACK"
+ ],
+ "SMITH": [
+  "BLACK",
+  "LOCK"
+ ],
+ "SWAN": [
+  "BLACK"
+ ],
+ "TIE": [
+  "BLACK",
+  "BOW",
+  "HOG",
+  "NECK",
+  "TONGUE",
+  "ZIP"
+ ],
+ "TOP": [
+  "BLACK",
+  "BOX",
+  "CARROT",
+  "COOK",
+  "COUNTER",
+  "DESK",
+  "HIGH",
+  "HILL",
+  "LAP",
+  "MUFFIN",
+  "ROOF",
+  "SPINNING",
+  "STOVE",
+  "TABLE",
+  "TANK",
+  "TREE",
+  "TUBE"
+ ],
+ "WALNUT": [
+  "BLACK"
+ ],
+ "RUNNER": [
+  "BLADE",
+  "FRONT",
+  "ROAD"
+ ],
+ "FORT": [
+  "BLANKET",
+  "PILLOW",
+  "SNOW"
+ ],
+ "STATEMENT": [
+  "BLANKET"
+ ],
+ "OFF": [
+  "BLAST",
+  "BRUSH",
+  "CAST",
+  "CUT",
+  "FACE",
+  "HAND",
+  "KICK",
+  "LIFT",
+  "PEEL",
+  "PLAY",
+  "RIP",
+  "SEND",
+  "SHOW",
+  "SIGN",
+  "SPIN",
+  "STAND",
+  "TAKE",
+  "TIP"
+ ],
+ "DATE": [
+  "BLIND",
+  "FIRST",
+  "PLAY",
+  "SPEED"
+ ],
+ "SPOT": [
+  "BLIND",
+  "HOT",
+  "SUN"
+ ],
+ "BUSTER": [
+  "BLOCK",
+  "DOOR"
+ ],
+ "PARTY": [
+  "BLOCK",
+  "COCKTAIL",
+  "DANCE",
+  "DINNER",
+  "GARDEN",
+  "HOLIDAY",
+  "HOUSE",
+  "KEG",
+  "PIZZA",
+  "POOL",
+  "SEARCH",
+  "SLUMBER",
+  "TEA",
+  "THIRD",
+  "WEDDING"
+ ],
+ "HOUND": [
+  "BLOOD",
+  "FOX",
+  "WOLF"
+ ],
+ "STREAM": [
+  "BLOOD",
+  "DOWN",
+  "TROUT",
+  "UP"
+ ],
+ "DRYER": [
+  "BLOW"
+ ],
+ "TORCH": [
+  "BLOW"
+ ],
+ "CHEESE": [
+  "BLUE",
+  "COTTAGE",
+  "CREAM",
+  "GRILLED",
+  "STRING",
+  "SWISS"
+ ],
+ "CHIP": [
+  "BLUE",
+  "CHOCOLATE",
+  "COMPUTER",
+  "MICRO",
+  "POKER",
+  "POTATO"
+ ],
+ "COLLAR": [
+  "BLUE",
+  "DOG",
+  "WHITE"
+ ],
+ "FIN": [
+  "BLUE",
+  "SHARK"
+ ],
+ "GRASS": [
+  "BLUE",
+  "CRAB",
+  "LEMON",
+  "WHEAT"
+ ],
+ "JAY": [
+  "BLUE"
+ ],
+ "JEAN": [
+  "BLUE"
+ ],
+ "MOON": [
+  "BLUE",
+  "FULL",
+  "HALF",
+  "HARVEST",
+  "HONEY",
+  "NEW"
+ ],
+ "PRINT": [
+  "BLUE",
+  "FINGER",
+  "FOOT",
+  "HAND",
+  "PAW",
+  "SCREEN",
+  "SMALL",
+  "THUMB"
+ ],
+ "RIBBON": [
+  "BLUE"
+ ],
+ "SKY": [
+  "BLUE"
+ ],
+ "STREAK": [
+  "BLUE"
+ ],
+ "WHALE": [
+  "BLUE",
+  "KILLER"
+ ],
+ "GAME": [
+  "BALL",
+  "BOARD",
+  "CARD",
+  "END",
+  "FAIR",
+  "HOME",
+  "MIND",
+  "VIDEO",
+  "WAITING"
+ ],
+ "MEETING": [
+  "BOARD"
+ ],
+ "WALK": [
+  "BOARD",
+  "CAKE",
+  "CAT",
+  "CROSS",
+  "JAY",
+  "MOON",
+  "SIDE",
+  "SKY",
+  "SLEEP",
+  "SPACE"
+ ],
+ "PASS": [
+  "BOARDING",
+  "BUS",
+  "FORWARD",
+  "HALL",
+  "OVER",
+  "SEASON",
+  "UNDER"
+ ],
+ "SCHOOL": [
+  "AFTER",
+  "BOARDING",
+  "FINISHING",
+  "GRADE",
+  "HIGH",
+  "HOME",
+  "LAW",
+  "NIGHT",
+  "OLD",
+  "SUMMER"
+ ],
+ "LOAD": [
+  "BOAT",
+  "CASE",
+  "DOWN",
+  "OVER",
+  "TRUCK",
+  "UP",
+  "WORK"
+ ],
+ "BUILDER": [
+  "BODY",
+  "SHIP"
+ ],
+ "GUARD": [
+  "BODY",
+  "COAST",
+  "CROSSING",
+  "LIFE",
+  "MOUTH",
+  "MUD",
+  "POINT"
+ ],
+ "SUIT": [
+  "BIRTHDAY",
+  "BODY",
+  "JUMP",
+  "LAW",
+  "MONKEY",
+  "SNOW",
+  "SPACE",
+  "SWIM",
+  "TRACK",
+  "WET"
+ ],
+ "SURF": [
+  "BODY",
+  "COUCH",
+  "KITE",
+  "WIND"
+ ],
+ "CUTTER": [
+  "BOLT",
+  "BOX",
+  "COOKIE",
+  "PIZZA",
+  "WIRE"
+ ],
+ "SHELL": [
+  "BOMB",
+  "CLAM",
+  "COCONUT",
+  "EGG",
+  "NUT",
+  "OYSTER",
+  "PEANUT",
+  "SEA",
+  "TURTLE",
+  "WALNUT"
+ ],
+ "DRY": [
+  "BLOW",
+  "BONE",
+  "TUMBLE"
+ ],
+ "CASE": [
+  "BASKET",
+  "BOOK",
+  "BRIEF",
+  "COLD",
+  "COURT",
+  "GLASSES",
+  "GUITAR",
+  "HEAD",
+  "JEWEL",
+  "NUT",
+  "PENCIL",
+  "PHONE",
+  "PILLOW",
+  "SHOW",
+  "STAIR",
+  "SUIT",
+  "TROPHY",
+  "VIOLIN"
+ ],
+ "SHELF": [
+  "BOOK"
+ ],
+ "STORE": [
+  "BOOK",
+  "CANDY",
+  "DOLLAR",
+  "DRUG",
+  "GENERAL",
+  "RECORD",
+  "SUPER",
+  "TOY"
+ ],
+ "WORM": [
+  "BOOK",
+  "EARTH",
+  "GLOW",
+  "INCH",
+  "RING",
+  "SILK"
+ ],
+ "LACE": [
+  "BOOT",
+  "NECK",
+  "SHOE"
+ ],
+ "LEG": [
+  "BOOT",
+  "FROG",
+  "PEG",
+  "TURKEY"
+ ],
+ "STRAP": [
+  "BOOT",
+  "GUITAR",
+  "SPAGHETTI"
+ ],
+ "CAP": [
+  "BOTTLE",
+  "HUB",
+  "ICE",
+  "KNEE",
+  "MUSHROOM",
+  "NIGHT",
+  "SHOWER",
+  "SNOW",
+  "SWIM",
+  "THINKING"
+ ],
+ "FED": [
+  "BOTTLE"
+ ],
+ "NECK": [
+  "BOTTLE",
+  "GOOSE",
+  "TURKEY",
+  "TURTLE"
+ ],
+ "OPENER": [
+  "BOTTLE",
+  "CAN",
+  "SEASON"
+ ],
+ "ROCKET": [
+  "BOTTLE",
+  "SKY"
+ ],
+ "CUT": [
+  "BOWL",
+  "BUZZ",
+  "CLEAN",
+  "COLD",
+  "CROSS",
+  "HAIR",
+  "PAPER"
+ ],
+ "ALLEY": [
+  "BOWLING"
+ ],
+ "LANE": [
+  "BOWLING"
+ ],
+ "PIN": [
+  "BOBBY",
+  "BOWLING",
+  "CLOTHES",
+  "HAIR",
+  "KING",
+  "ROLLING",
+  "SAFETY",
+  "TIE"
+ ],
+ "SHOE": [
+  "BALLET",
+  "BOWLING",
+  "DRESS",
+  "GYM",
+  "HORSE",
+  "RUNNING",
+  "SNOW",
+  "TENNIS"
+ ],
+ "CAR": [
+  "BOX",
+  "CABLE",
+  "RACE",
+  "SIDE",
+  "SPORTS",
+  "SQUAD",
+  "STOCK",
+  "STREET",
+  "SUBWAY"
+ ],
+ "KITE": [
+  "BOX"
+ ],
+ "OFFICE": [
+  "BOX",
+  "POST",
+  "TICKET"
+ ],
+ "SET": [
+  "BOX",
+  "DRUM",
+  "MIND",
+  "SUN",
+  "SWING",
+  "TRAIN"
+ ],
+ "SPRING": [
+  "BOX",
+  "HAND",
+  "HOT",
+  "OFF"
+ ],
+ "GLOVE": [
+  "BOXING",
+  "GOLF",
+  "HOCKEY",
+  "KID",
+  "OVEN",
+  "RUBBER"
+ ],
+ "FRIEND": [
+  "BOY",
+  "GIRL"
+ ],
+ "HOOD": [
+  "BOY",
+  "BROTHER",
+  "CHILD",
+  "FATHER"
+ ],
+ "SCOUT": [
+  "BOY",
+  "CUB",
+  "EAGLE",
+  "GIRL",
+  "TALENT"
+ ],
+ "CHILD": [
+  "BRAIN",
+  "FLOWER",
+  "FOSTER",
+  "GOD",
+  "GRAND",
+  "STEP"
+ ],
+ "POWER": [
+  "BRAIN",
+  "FLOWER",
+  "GIRL",
+  "HORSE",
+  "SOLAR",
+  "STAR",
+  "SUPER",
+  "WILL"
+ ],
+ "STEM": [
+  "BRAIN"
+ ],
+ "STORM": [
+  "BRAIN",
+  "DUST",
+  "FIRE",
+  "HAIL",
+  "ICE",
+  "PERFECT",
+  "RAIN",
+  "SAND",
+  "SNOW",
+  "THUNDER",
+  "WIND"
+ ],
+ "PAD": [
+  "BRAKE",
+  "CRASH",
+  "KEY",
+  "KNEE",
+  "LAUNCH",
+  "LILY",
+  "MOUSE",
+  "NOTE",
+  "SCRATCH",
+  "SHOULDER",
+  "SKETCH",
+  "TOUCH"
+ ],
+ "KNUCKLE": [
+  "BRASS"
+ ],
+ "RING": [
+  "BOXING",
+  "BRASS",
+  "CLASS",
+  "DIAMOND",
+  "EAR",
+  "KEY",
+  "MOOD",
+  "NOSE",
+  "ONION",
+  "TOE",
+  "WEDDING",
+  "WRESTLING"
+ ],
+ "BASKET": [
+  "BREAD",
+  "EASTER",
+  "GIFT",
+  "LAUNDRY",
+  "PICNIC",
+  "WASTE"
+ ],
+ "CRUMB": [
+  "BREAD"
+ ],
+ "STICK": [
+  "BREAD",
+  "BROOM",
+  "CANDLE",
+  "CARROT",
+  "CHOP",
+  "CUE",
+  "DIP",
+  "DRUM",
+  "FISH",
+  "GLUE",
+  "HOCKEY",
+  "JOY",
+  "LIP",
+  "MATCH",
+  "POGO",
+  "PRETZEL",
+  "SLAP",
+  "YARD"
+ ],
+ "WINNER": [
+  "BREAD"
+ ],
+ "FAST": [
+  "BREAK"
+ ],
+ "MASTER": [
+  "BREW",
+  "CHESS",
+  "GRILL",
+  "HEAD",
+  "RING",
+  "SCOUT",
+  "STATION"
+ ],
+ "PUB": [
+  "BREW"
+ ],
+ "LAYER": [
+  "BRICK"
+ ],
+ "ROAD": [
+  "BACK",
+  "BRICK",
+  "COUNTRY",
+  "CROSS",
+  "DIRT",
+  "OFF",
+  "RAIL",
+  "TOLL"
+ ],
+ "WALL": [
+  "BRICK",
+  "CASTLE",
+  "DRY",
+  "FIRE",
+  "PAY",
+  "SEA",
+  "STONE"
+ ],
+ "GROOM": [
+  "BRIDE"
+ ],
+ "CLOSET": [
+  "BROOM"
+ ],
+ "BEAR": [
+  "BLACK",
+  "BROWN",
+  "GRIZZLY",
+  "GUMMY",
+  "KOALA",
+  "POLAR",
+  "TEDDY"
+ ],
+ "NOSE": [
+  "BROWN",
+  "NEEDLE"
+ ],
+ "RICE": [
+  "BROWN",
+  "WILD"
+ ],
+ "SUGAR": [
+  "BROWN"
+ ],
+ "GUM": [
+  "BUBBLE"
+ ],
+ "HAT": [
+  "BOWLER",
+  "BUCKET",
+  "COWBOY",
+  "HARD",
+  "PARTY",
+  "SANTA",
+  "STRAW",
+  "SUN",
+  "TOP"
+ ],
+ "NICKEL": [
+  "BUFFALO"
+ ],
+ "BITE": [
+  "BUG",
+  "FLEA",
+  "FROST",
+  "MOSQUITO",
+  "SNAKE",
+  "SOUND"
+ ],
+ "SPRAY": [
+  "BUG",
+  "HAIR"
+ ],
+ "WHIP": [
+  "BUGGY",
+  "BULL"
+ ],
+ "DOG": [
+  "BULL",
+  "CORN",
+  "GUARD",
+  "GUIDE",
+  "HOT",
+  "LAP",
+  "MAD",
+  "POLICE",
+  "PUPPY",
+  "SERVICE",
+  "SHEEP",
+  "TOP",
+  "UNDER",
+  "WATCH"
+ ],
+ "DOZER": [
+  "BULL"
+ ],
+ "FIGHT": [
+  "BULL",
+  "DOG",
+  "FIST",
+  "FOOD",
+  "GUN",
+  "KNIFE",
+  "PILLOW",
+  "PRIZE",
+  "SNOWBALL",
+  "SWORD",
+  "WATER"
+ ],
+ "FROG": [
+  "BULL",
+  "TREE"
+ ],
+ "HORN": [
+  "BULL",
+  "CAR",
+  "FOG",
+  "FRENCH",
+  "GREEN",
+  "LONG",
+  "SHOE"
+ ],
+ "PEN": [
+  "BALLPOINT",
+  "BULL",
+  "FOUNTAIN",
+  "PIG",
+  "PLAY"
+ ],
+ "BEE": [
+  "BUMBLE",
+  "BUSY",
+  "HONEY",
+  "KILLER",
+  "QUEEN",
+  "SPELLING",
+  "WORKER"
+ ],
+ "BED": [
+  "BUNK",
+  "DAY",
+  "DEATH",
+  "FEATHER",
+  "FLOWER",
+  "HOT",
+  "LAKE",
+  "RIVER",
+  "SEA",
+  "SOFA",
+  "TWIN",
+  "WATER"
+ ],
+ "SLOPE": [
+  "BUNNY"
+ ],
+ "JOINT": [
+  "BURGER"
+ ],
+ "DRIVER": [
+  "BUS",
+  "SCREW",
+  "TAXI",
+  "TRUCK"
+ ],
+ "BABY": [
+  "BUSH",
+  "CRY"
+ ],
+ "WHACK": [
+  "BUSH"
+ ],
+ "LUNCH": [
+  "BUSINESS",
+  "SACK"
+ ],
+ "CREAM": [
+  "BUTTER",
+  "ICE",
+  "SHAVING",
+  "SOUR",
+  "SUN",
+  "WHIPPED"
+ ],
+ "CUP": [
+  "BUTTER",
+  "COFFEE",
+  "EGG",
+  "PAPER",
+  "PUDDING",
+  "SIPPY",
+  "TEA",
+  "WORLD"
+ ],
+ "FINGER": [
+  "BUTTER",
+  "FOAM",
+  "FORE",
+  "LADY",
+  "RING"
+ ],
+ "FLY": [
+  "BAR",
+  "BUTTER",
+  "DRAGON",
+  "FIRE",
+  "FRUIT",
+  "HORSE",
+  "HOUSE",
+  "MAY"
+ ],
+ "KNIFE": [
+  "BREAD",
+  "BUTTER",
+  "BUTTERFLY",
+  "JACK",
+  "PALETTE",
+  "PEN",
+  "POCKET",
+  "STEAK"
+ ],
+ "MILK": [
+  "ALMOND",
+  "BUTTER",
+  "COCONUT",
+  "OAT",
+  "WHOLE"
+ ],
+ "NUT": [
+  "BUTTER",
+  "CHEST",
+  "DOUGH",
+  "HAZEL",
+  "PEA",
+  "PINE",
+  "WING"
+ ],
+ "SCOTCH": [
+  "BUTTER",
+  "HOP"
+ ],
+ "EFFECT": [
+  "BUTTERFLY"
+ ],
+ "KISS": [
+  "BUTTERFLY"
+ ],
+ "NET": [
+  "BUTTERFLY",
+  "DRAG",
+  "FISH",
+  "HAIR",
+  "SAFETY"
+ ],
+ "HOLE": [
+  "BLACK",
+  "BUTTON",
+  "DONUT",
+  "FOX",
+  "KEY",
+  "LOOP",
+  "MAN",
+  "MOUSE",
+  "PEEP",
+  "PIE",
+  "PIGEON",
+  "PIN",
+  "PORT",
+  "POT",
+  "RABBIT",
+  "SINK",
+  "WORM"
+ ],
+ "WORD": [
+  "BUZZ",
+  "CODE",
+  "CROSS",
+  "KEY",
+  "PASS"
+ ],
+ "FEVER": [
+  "CABIN"
+ ],
+ "BATTER": [
+  "CAKE",
+  "PANCAKE"
+ ],
+ "MIX": [
+  "CAKE",
+  "PANCAKE"
+ ],
+ "PAN": [
+  "BED",
+  "CAKE",
+  "DUST",
+  "FRYING",
+  "SAUCE"
+ ],
+ "POP": [
+  "CAKE",
+  "SODA"
+ ],
+ "BACK": [
+  "CALL",
+  "COME",
+  "CUT",
+  "DRAW",
+  "FALL",
+  "FEED",
+  "FLASH",
+  "FULL",
+  "HALF",
+  "HARD",
+  "HATCH",
+  "HORSE",
+  "OUT",
+  "PAPER",
+  "PIGGY",
+  "PLAY",
+  "QUARTER",
+  "SET",
+  "TALK",
+  "THROW"
+ ],
+ "CENTER": [
+  "CALL"
+ ],
+ "COUNSELOR": [
+  "CAMP"
+ ],
+ "SITE": [
+  "CAMP",
+  "JOB",
+  "WEB"
+ ],
+ "STOVE": [
+  "CAMP"
+ ],
+ "WAX": [
+  "CANDLE",
+  "EAR"
+ ],
+ "APPLE": [
+  "BIG",
+  "CANDY",
+  "CRAB",
+  "PINE",
+  "TOFFEE"
+ ],
+ "BAR": [
+  "CANDY",
+  "CROSS",
+  "CROW",
+  "DIVE",
+  "GRANOLA",
+  "HANDLE",
+  "JUICE",
+  "MONKEY",
+  "SALAD",
+  "SAND",
+  "SIDE",
+  "SNACK",
+  "SPACE"
+ ],
+ "CANE": [
+  "CANDY",
+  "SUGAR"
+ ],
+ "CORN": [
+  "BABY",
+  "CANDY",
+  "KETTLE",
+  "PEPPER",
+  "POP",
+  "SWEET"
+ ],
+ "STRIPE": [
+  "CANDY",
+  "PIN",
+  "TIGER"
+ ],
+ "FODDER": [
+  "CANNON"
+ ],
+ "PADDLE": [
+  "CANOE",
+  "DOG",
+  "KAYAK"
+ ],
+ "TRIP": [
+  "CANOE",
+  "CLASS",
+  "DAY",
+  "EGO",
+  "FIELD",
+  "GUILT",
+  "POWER",
+  "ROAD"
+ ],
+ "GUN": [
+  "CAP",
+  "FLARE",
+  "GLUE",
+  "HAND",
+  "MACHINE",
+  "NAIL",
+  "POP",
+  "RAY",
+  "SHOT",
+  "SQUIRT",
+  "STAPLE",
+  "WATER"
+ ],
+ "ALARM": [
+  "BURGLAR",
+  "CAR",
+  "FALSE",
+  "FIRE",
+  "SMOKE"
+ ],
+ "POOL": [
+  "CAR",
+  "GENE",
+  "SWIMMING",
+  "TIDE",
+  "WAVE",
+  "WHIRL"
+ ],
+ "SICK": [
+  "CAR",
+  "HOME",
+  "LOVE",
+  "SEA"
+ ],
+ "HOLDER": [
+  "CARD",
+  "CUP",
+  "PLACE",
+  "POT",
+  "RECORD",
+  "TICKET"
+ ],
+ "SHARP": [
+  "CARD"
+ ],
+ "FREE": [
+  "CARE"
+ ],
+ "GIVER": [
+  "CARE"
+ ],
+ "TAKER": [
+  "CARE",
+  "TICKET"
+ ],
+ "RIDE": [
+  "CARPET",
+  "HAY",
+  "JOY",
+  "OVER"
+ ],
+ "CAKE": [
+  "BIRTHDAY",
+  "CARROT",
+  "CHEESE",
+  "COFFEE",
+  "CRAB",
+  "CUP",
+  "FISH",
+  "FRUIT",
+  "HOT",
+  "LAYER",
+  "MARBLE",
+  "PAN",
+  "PATTY",
+  "RICE",
+  "SHEET",
+  "SHORT",
+  "SPONGE",
+  "WEDDING"
+ ],
+ "WHEEL": [
+  "CART",
+  "COLOR",
+  "FERRIS",
+  "FLY",
+  "FREE",
+  "PADDLE",
+  "PIN",
+  "STEERING",
+  "WAGON",
+  "WATER"
+ ],
+ "AWAY": [
+  "CAST",
+  "GET",
+  "HIDE",
+  "RUN",
+  "STOW",
+  "TAKE"
+ ],
+ "IRON": [
+  "CAST",
+  "WAFFLE"
+ ],
+ "GATE": [
+  "CASTLE",
+  "FLOOD",
+  "GARDEN",
+  "STARTING",
+  "TAIL",
+  "WATER"
+ ],
+ "KEEP": [
+  "CASTLE",
+  "UP"
+ ],
+ "NAP": [
+  "CAT",
+  "KID"
+ ],
+ "NIP": [
+  "CAT"
+ ],
+ "DRIVE": [
+  "CATTLE",
+  "FLASH",
+  "HARD",
+  "OVER",
+  "TEST",
+  "THUMB"
+ ],
+ "PROD": [
+  "CATTLE"
+ ],
+ "RANCH": [
+  "CATTLE"
+ ],
+ "IN": [
+  "BUILT",
+  "CAVE",
+  "CHECK",
+  "DROP",
+  "PLUG",
+  "SIT",
+  "WALK"
+ ],
+ "FAN": [
+  "CEILING"
+ ],
+ "PIECE": [
+  "CENTER",
+  "CHESS",
+  "MASTER",
+  "MOUTH",
+  "SHOW"
+ ],
+ "GANG": [
+  "CHAIN"
+ ],
+ "LIGHTNING": [
+  "CHAIN",
+  "HEAT"
+ ],
+ "LINK": [
+  "CHAIN",
+  "CUFF"
+ ],
+ "SAW": [
+  "BUZZ",
+  "CHAIN",
+  "HACK",
+  "JIG",
+  "RIP",
+  "SEE"
+ ],
+ "SMOKE": [
+  "CHAIN"
+ ],
+ "LIFT": [
+  "CHAIR",
+  "FACE",
+  "FORK",
+  "UP"
+ ],
+ "PERSON": [
+  "CHAIR"
+ ],
+ "DUST": [
+  "CHALK",
+  "FAIRY",
+  "GOLD",
+  "MOON",
+  "PIXIE",
+  "SAW",
+  "STAR"
+ ],
+ "MUSIC": [
+  "CHAMBER",
+  "COUNTRY",
+  "FOLK",
+  "SHEET"
+ ],
+ "FLUTE": [
+  "CHAMPAGNE"
+ ],
+ "GLASS": [
+  "CHAMPAGNE",
+  "EYE",
+  "FIBER",
+  "HOUR",
+  "LOOKING",
+  "MAGNIFYING",
+  "SAFETY",
+  "SHOT",
+  "SPY",
+  "STAINED",
+  "WINE"
+ ],
+ "TOAST": [
+  "CHAMPAGNE"
+ ],
+ "OVER": [
+  "CHANGE",
+  "COMB",
+  "CROSS",
+  "FLY",
+  "GAME",
+  "HAND",
+  "LAY",
+  "PASS",
+  "PULL",
+  "PUSH",
+  "ROLL",
+  "SLEEP",
+  "TAKE",
+  "TURN"
+ ],
+ "PURSE": [
+  "CHANGE",
+  "COIN"
+ ],
+ "GRILL": [
+  "CHARCOAL"
+ ],
+ "SKETCH": [
+  "CHARCOAL",
+  "PENCIL"
+ ],
+ "TOPPER": [
+  "CHART"
+ ],
+ "BOOK": [
+  "CHECK",
+  "COMIC",
+  "COOK",
+  "FLIP",
+  "GUEST",
+  "GUIDE",
+  "HAND",
+  "LIBRARY",
+  "LOG",
+  "MATCH",
+  "NOTE",
+  "PHONE",
+  "PICTURE",
+  "PLAY",
+  "POCKET",
+  "RULE",
+  "SCRAP",
+  "SKETCH",
+  "SONG",
+  "STORY",
+  "TEXT",
+  "WORK",
+  "YEAR"
+ ],
+ "MATE": [
+  "CHECK",
+  "CLASS",
+  "HOUSE",
+  "PLAY",
+  "ROOM",
+  "SCHOOL",
+  "SHIP",
+  "SOUL",
+  "TEAM"
+ ],
+ "BURGER": [
+  "BEAN",
+  "CHEESE",
+  "HAM",
+  "TURKEY",
+  "VEGGIE"
+ ],
+ "CLOTH": [
+  "CHEESE",
+  "DISH",
+  "TABLE",
+  "WASH"
+ ],
+ "STEAK": [
+  "CHEESE"
+ ],
+ "BLOSSOM": [
+  "CHERRY"
+ ],
+ "BOMB": [
+  "BATH",
+  "CHERRY",
+  "DIVE",
+  "PHOTO",
+  "SMOKE",
+  "STINK",
+  "TIME"
+ ],
+ "PICK": [
+  "CHERRY",
+  "DRAFT",
+  "GUITAR",
+  "HAND",
+  "ICE",
+  "TOOTH"
+ ],
+ "TOMATO": [
+  "CHERRY"
+ ],
+ "CLUB": [
+  "BOOK",
+  "CHESS",
+  "COUNTRY",
+  "FAN",
+  "FIGHT",
+  "GLEE",
+  "GOLF",
+  "NIGHT"
+ ],
+ "MATCH": [
+  "CHESS"
+ ],
+ "TOY": [
+  "CHEW"
+ ],
+ "COOP": [
+  "CHICKEN"
+ ],
+ "FEED": [
+  "CHICKEN",
+  "SPOON"
+ ],
+ "NUGGET": [
+  "CHICKEN"
+ ],
+ "POX": [
+  "CHICKEN"
+ ],
+ "SCRATCH": [
+  "CHICKEN"
+ ],
+ "SOUP": [
+  "ALPHABET",
+  "CHICKEN",
+  "NOODLE",
+  "ONION",
+  "PEA",
+  "TOMATO"
+ ],
+ "BIRTH": [
+  "CHILD"
+ ],
+ "CARE": [
+  "CHILD",
+  "DAY",
+  "SKIN"
+ ],
+ "PROOF": [
+  "CHILD",
+  "STORM",
+  "WATER",
+  "WEATHER"
+ ],
+ "STACK": [
+  "CHIMNEY",
+  "HAY",
+  "SMOKE"
+ ],
+ "SWEEP": [
+  "CHIMNEY"
+ ],
+ "MUNK": [
+  "CHIP"
+ ],
+ "SUEY": [
+  "CHOP"
+ ],
+ "CAROL": [
+  "CHRISTMAS"
+ ],
+ "ACT": [
+  "BALANCING",
+  "CIRCUS",
+  "CLASS",
+  "DISAPPEARING",
+  "DOUBLE",
+  "RIOT",
+  "VANISHING"
+ ],
+ "TENT": [
+  "CIRCUS"
+ ],
+ "BLOCK": [
+  "CITY",
+  "ENGINE",
+  "ROAD",
+  "SUN"
+ ],
+ "HALL": [
+  "CITY",
+  "DANCE",
+  "MUSIC",
+  "TOWN"
+ ],
+ "SCAPE": [
+  "CITY",
+  "LAND"
+ ],
+ "WIDE": [
+  "CITY",
+  "WORLD"
+ ],
+ "BAKE": [
+  "CLAM"
+ ],
+ "CHOWDER": [
+  "CLAM"
+ ],
+ "SLATE": [
+  "CLEAN"
+ ],
+ "DIVER": [
+  "CLIFF",
+  "SKY"
+ ],
+ "EDGE": [
+  "CLIFF",
+  "STRAIGHT"
+ ],
+ "HANGER": [
+  "CLIFF",
+  "COAT"
+ ],
+ "ART": [
+  "CLIP"
+ ],
+ "RADIO": [
+  "CLOCK",
+  "PIRATE"
+ ],
+ "WISE": [
+  "CLOCK",
+  "STREET"
+ ],
+ "BURST": [
+  "CLOUD",
+  "OUT",
+  "STAR"
+ ],
+ "SANDWICH": [
+  "CLUB"
+ ],
+ "BIN": [
+  "COAL",
+  "RECYCLING"
+ ],
+ "MINE": [
+  "COAL",
+  "GOLD",
+  "LAND",
+  "STRIP"
+ ],
+ "MINER": [
+  "COAL"
+ ],
+ "TAIL": [
+  "COAT",
+  "COTTON",
+  "DOVE",
+  "FISH",
+  "FOX",
+  "LOBSTER",
+  "PIG",
+  "PONY",
+  "SHIRT"
+ ],
+ "WEB": [
+  "COB",
+  "SPIDER"
+ ],
+ "OIL": [
+  "BABY",
+  "COCONUT",
+  "CRUDE",
+  "MOTOR",
+  "OLIVE",
+  "SNAKE"
+ ],
+ "BREAKER": [
+  "CODE",
+  "ICE",
+  "RECORD",
+  "TIE",
+  "WIND"
+ ],
+ "NAME": [
+  "CODE",
+  "FILE",
+  "LAST",
+  "STAGE"
+ ],
+ "RED": [
+  "CODE"
+ ],
+ "BEAN": [
+  "BAKED",
+  "COFFEE",
+  "GREEN",
+  "JELLY",
+  "KIDNEY",
+  "STRING"
+ ],
+ "BREAK": [
+  "COFFEE",
+  "DAY",
+  "HEART",
+  "JAIL",
+  "LUCKY",
+  "LUNCH",
+  "OUT",
+  "SPRING",
+  "TIE"
+ ],
+ "MUG": [
+  "COFFEE"
+ ],
+ "POT": [
+  "COFFEE",
+  "CROCK",
+  "FLOWER",
+  "HOT",
+  "JACK",
+  "LOBSTER",
+  "MELTING",
+  "PLANT",
+  "STOCK",
+  "TEA"
+ ],
+ "TABLE": [
+  "COFFEE",
+  "DINNER",
+  "KITCHEN",
+  "PERIODIC",
+  "PICNIC",
+  "POKER",
+  "POOL",
+  "ROUND",
+  "TIME",
+  "TRAY",
+  "TURN",
+  "WATER"
+ ],
+ "OP": [
+  "COIN",
+  "PHOTO"
+ ],
+ "SLOT": [
+  "COIN"
+ ],
+ "TOSS": [
+  "COIN",
+  "RING"
+ ],
+ "SHOULDER": [
+  "COLD"
+ ],
+ "SORE": [
+  "BED",
+  "CANKER",
+  "COLD",
+  "EYE"
+ ],
+ "TURKEY": [
+  "COLD"
+ ],
+ "BLIND": [
+  "COLOR",
+  "SNOW"
+ ],
+ "RELIEF": [
+  "COMIC"
+ ],
+ "STRIP": [
+  "COMIC",
+  "WEATHER"
+ ],
+ "WARE": [
+  "COOK",
+  "FLAT",
+  "GLASS",
+  "HARD",
+  "KITCHEN",
+  "SILVER",
+  "SOFT"
+ ],
+ "DOUGH": [
+  "COOKIE",
+  "PLAY"
+ ],
+ "REEF": [
+  "CORAL"
+ ],
+ "SNAKE": [
+  "CORAL",
+  "CORN",
+  "GARDEN",
+  "GRASS",
+  "RATTLE",
+  "SEA",
+  "WATER"
+ ],
+ "COB": [
+  "CORN"
+ ],
+ "FLAKE": [
+  "CORN",
+  "SNOW"
+ ],
+ "HUSK": [
+  "CORN"
+ ],
+ "MAZE": [
+  "CORN"
+ ],
+ "MEAL": [
+  "CORN",
+  "OAT",
+  "PIECE"
+ ],
+ "ROW": [
+  "CORN"
+ ],
+ "STARCH": [
+  "CORN"
+ ],
+ "CANDY": [
+  "ARM",
+  "COTTON",
+  "EAR",
+  "EYE",
+  "HARD",
+  "ROCK"
+ ],
+ "MOUTH": [
+  "COTTON",
+  "MOTOR"
+ ],
+ "SWAB": [
+  "COTTON"
+ ],
+ "WOOL": [
+  "COTTON"
+ ],
+ "CUSHION": [
+  "COUCH",
+  "PIN",
+  "SEAT"
+ ],
+ "POTATO": [
+  "COUCH",
+  "SWEET"
+ ],
+ "JESTER": [
+  "COURT"
+ ],
+ "ALL": [
+  "COVER",
+  "OVER"
+ ],
+ "CHARGE": [
+  "COVER"
+ ],
+ "GIRL": [
+  "COVER",
+  "COW",
+  "FLOWER",
+  "PAPER",
+  "SCHOOL",
+  "VALLEY"
+ ],
+ "LETTER": [
+  "CHAIN",
+  "COVER",
+  "FORM",
+  "LOVE",
+  "NEWS"
+ ],
+ "HIDE": [
+  "COW"
+ ],
+ "BARREL": [
+  "CRACKER",
+  "GUN",
+  "OAK",
+  "OIL",
+  "RAIN"
+ ],
+ "BEER": [
+  "CRAFT",
+  "ROOT"
+ ],
+ "FAIR": [
+  "COUNTY",
+  "CRAFT",
+  "JOB",
+  "SCIENCE",
+  "STATE"
+ ],
+ "COURSE": [
+  "CRASH",
+  "GOLF"
+ ],
+ "DIET": [
+  "CRASH"
+ ],
+ "LAND": [
+  "CRASH",
+  "DREAM",
+  "FARM",
+  "GRASS",
+  "HEART",
+  "HOME",
+  "MAIN",
+  "OVER",
+  "PARK",
+  "WONDER",
+  "WOOD"
+ ],
+ "TEST": [
+  "ACID",
+  "BLOOD",
+  "CRASH",
+  "ROAD",
+  "SCREEN",
+  "STRESS",
+  "TASTE"
+ ],
+ "PUFF": [
+  "CREAM",
+  "POWDER"
+ ],
+ "SODA": [
+  "CREAM",
+  "DIET"
+ ],
+ "BOW": [
+  "CROSS",
+  "RAIN"
+ ],
+ "BREED": [
+  "CROSS"
+ ],
+ "CHECK": [
+  "CROSS",
+  "DOUBLE",
+  "RAIN",
+  "SPOT"
+ ],
+ "TOWN": [
+  "CROSS",
+  "DOWN",
+  "GHOST",
+  "HOME",
+  "MID",
+  "UP"
+ ],
+ "WIND": [
+  "CROSS",
+  "DOWN",
+  "HEAD",
+  "SECOND",
+  "TAIL",
+  "WHIRL",
+  "WOOD"
+ ],
+ "PUZZLE": [
+  "CROSSWORD",
+  "JIGSAW"
+ ],
+ "JEWEL": [
+  "CROWN"
+ ],
+ "MOLDING": [
+  "CROWN"
+ ],
+ "CALL": [
+  "CASTING",
+  "CLOSE",
+  "CURTAIN",
+  "HOUSE",
+  "LAST",
+  "PHONE",
+  "ROLL",
+  "VIDEO"
+ ],
+ "ROD": [
+  "CURTAIN",
+  "LIGHTNING"
+ ],
+ "COVER": [
+  "CUSHION",
+  "HARD",
+  "UNDER"
+ ],
+ "THROAT": [
+  "CUT"
+ ],
+ "PATH": [
+  "CYCLE",
+  "FLIGHT",
+  "FOOT",
+  "WAR"
+ ],
+ "CHAIN": [
+  "DAISY",
+  "FOOD",
+  "KEY",
+  "SUPPLY"
+ ],
+ "FLOOR": [
+  "DANCE",
+  "FACTORY",
+  "FOREST",
+  "GROUND",
+  "TRADING"
+ ],
+ "STUDIO": [
+  "DANCE"
+ ],
+ "NIGHT": [
+  "DATE",
+  "GAME",
+  "MID",
+  "OPENING",
+  "OVER",
+  "POKER",
+  "SLEEPLESS",
+  "TWELFTH"
+ ],
+ "DREAM": [
+  "DAY",
+  "FEVER",
+  "PIPE"
+ ],
+ "BOLT": [
+  "DEAD",
+  "LIGHTNING",
+  "THUNDER"
+ ],
+ "END": [
+  "DEAD",
+  "LOOSE",
+  "SPLIT",
+  "WEEK"
+ ],
+ "DISH": [
+  "DEEP",
+  "SIDE",
+  "SOAP"
+ ],
+ "FREEZE": [
+  "DEEP"
+ ],
+ "SEA": [
+  "DEEP"
+ ],
+ "ISLAND": [
+  "DESERT"
+ ],
+ "TONE": [
+  "DIAL",
+  "RING"
+ ],
+ "PLATE": [
+  "DINNER",
+  "HOME",
+  "HOT",
+  "LICENSE",
+  "NAME",
+  "PAPER",
+  "PIE"
+ ],
+ "WASHER": [
+  "DISH"
+ ],
+ "CATCHER": [
+  "DOG",
+  "DREAM"
+ ],
+ "EAR": [
+  "DOG",
+  "ELEPHANT"
+ ],
+ "SLED": [
+  "DOG"
+ ],
+ "TAG": [
+  "DOG",
+  "FREEZE",
+  "LASER",
+  "NAME",
+  "PHONE",
+  "PRICE",
+  "TOE"
+ ],
+ "TIRED": [
+  "DOG"
+ ],
+ "WHISTLE": [
+  "DOG",
+  "PENNY",
+  "TIN",
+  "WOLF"
+ ],
+ "WOOD": [
+  "BOX",
+  "DOG",
+  "DRIFT",
+  "FIRE",
+  "HARD",
+  "PLY",
+  "RED"
+ ],
+ "BILL": [
+  "DOLLAR",
+  "DUCK",
+  "PLAY"
+ ],
+ "SIGN": [
+  "BIRTH",
+  "DOLLAR",
+  "NEON",
+  "PEACE",
+  "STAR",
+  "STOP"
+ ],
+ "FRAME": [
+  "DOOR",
+  "FREEZE",
+  "PICTURE",
+  "TIME"
+ ],
+ "KNOB": [
+  "DOOR"
+ ],
+ "PRIZE": [
+  "DOOR"
+ ],
+ "AGENT": [
+  "DOUBLE",
+  "ESTATE",
+  "FREE",
+  "SECRET",
+  "SPORTS",
+  "TRAVEL"
+ ],
+ "CROSS": [
+  "DOUBLE",
+  "IRON",
+  "RED"
+ ],
+ "DECKER": [
+  "DOUBLE"
+ ],
+ "DUTCH": [
+  "DOUBLE"
+ ],
+ "HEADER": [
+  "DOUBLE"
+ ],
+ "TAKE": [
+  "DOUBLE",
+  "UP"
+ ],
+ "FALL": [
+  "DOWN",
+  "FREE",
+  "LAND",
+  "NIGHT",
+  "PIT",
+  "RAIN",
+  "SNOW",
+  "WATER"
+ ],
+ "POUR": [
+  "DOWN",
+  "OUT"
+ ],
+ "RIVER": [
+  "DOWN"
+ ],
+ "STAIRS": [
+  "DOWN",
+  "UP"
+ ],
+ "TURN": [
+  "DOWN",
+  "OVER",
+  "SIGN"
+ ],
+ "HORSE": [
+  "CHARLEY",
+  "CLOTHES",
+  "DARK",
+  "DRAFT",
+  "HOBBY",
+  "RACE",
+  "ROCKING",
+  "SAW",
+  "SEA",
+  "WAR",
+  "WORK"
+ ],
+ "FRUIT": [
+  "DRAGON",
+  "FORBIDDEN",
+  "GRAPE",
+  "JACK",
+  "KIWI",
+  "PASSION",
+  "STAR",
+  "STONE"
+ ],
+ "SLAYER": [
+  "DRAGON"
+ ],
+ "BRIDGE": [
+  "DRAW",
+  "FOOT",
+  "RAINBOW",
+  "ROPE",
+  "SUSPENSION",
+  "TOLL"
+ ],
+ "REHEARSAL": [
+  "DRESS"
+ ],
+ "BIT": [
+  "DRILL"
+ ],
+ "SERGEANT": [
+  "DRILL",
+  "STAFF"
+ ],
+ "SHAFT": [
+  "DRIVE",
+  "MINE"
+ ],
+ "THRU": [
+  "DRIVE"
+ ],
+ "KICK": [
+  "CORNER",
+  "DROP",
+  "FREE",
+  "HIGH",
+  "SCISSOR",
+  "SIDE"
+ ],
+ "MAJOR": [
+  "DRUM"
+ ],
+ "CLEAN": [
+  "DRY",
+  "SPRING"
+ ],
+ "DOCK": [
+  "DRY"
+ ],
+ "RUN": [
+  "DRY",
+  "FUN",
+  "HOME",
+  "OVER",
+  "SKI",
+  "TEST"
+ ],
+ "LING": [
+  "DUCK",
+  "EARTH",
+  "STAR"
+ ],
+ "POND": [
+  "DUCK",
+  "FISH",
+  "MILL"
+ ],
+ "TAPE": [
+  "DUCT",
+  "MASKING",
+  "MIX",
+  "RED",
+  "SCOTCH",
+  "TICKER",
+  "VIDEO"
+ ],
+ "BUGGY": [
+  "DUNE"
+ ],
+ "BOWL": [
+  "DUST",
+  "FISH",
+  "NOODLE",
+  "PUNCH",
+  "SALAD",
+  "SOUP"
+ ],
+ "OVEN": [
+  "BRICK",
+  "DUTCH",
+  "PIZZA",
+  "TOASTER"
+ ],
+ "EYE": [
+  "BLACK",
+  "EAGLE",
+  "FISH",
+  "GLASS",
+  "PINK",
+  "PRIVATE",
+  "RED",
+  "SHUT"
+ ],
+ "BUD": [
+  "EAR",
+  "ROSE"
+ ],
+ "LOBE": [
+  "EAR"
+ ],
+ "PHONE": [
+  "CELL",
+  "EAR",
+  "FLIP",
+  "HEAD",
+  "MICRO",
+  "MOBILE",
+  "SMART"
+ ],
+ "PLUG": [
+  "EAR",
+  "SPARK"
+ ],
+ "WIG": [
+  "EAR"
+ ],
+ "BOUND": [
+  "EARTH",
+  "FROST",
+  "HOME"
+ ],
+ "QUAKE": [
+  "EARTH"
+ ],
+ "BUNNY": [
+  "EASTER"
+ ],
+ "EGG": [
+  "EASTER",
+  "GOOSE",
+  "NEST",
+  "ROTTEN",
+  "SCRAMBLED"
+ ],
+ "CHAMBER": [
+  "ECHO"
+ ],
+ "LOCATION": [
+  "ECHO"
+ ],
+ "CARTON": [
+  "EGG",
+  "MILK"
+ ],
+ "NOG": [
+  "EGG"
+ ],
+ "PLANT": [
+  "EGG",
+  "FACE",
+  "HOUSE"
+ ],
+ "GREASE": [
+  "ELBOW"
+ ],
+ "SEAL": [
+  "ELEPHANT",
+  "HARBOR"
+ ],
+ "TRUNK": [
+  "ELEPHANT",
+  "SWIM"
+ ],
+ "ZONE": [
+  "END",
+  "STRIKE",
+  "TIME",
+  "WAR"
+ ],
+ "ARTIST": [
+  "ESCAPE"
+ ],
+ "HATCH": [
+  "ESCAPE"
+ ],
+ "ROUTE": [
+  "ESCAPE",
+  "PAPER"
+ ],
+ "GLADE": [
+  "EVER"
+ ],
+ "GREEN": [
+  "EVER",
+  "MINT",
+  "WINTER"
+ ],
+ "LASTING": [
+  "EVER"
+ ],
+ "MORE": [
+  "EVER"
+ ],
+ "BROW": [
+  "EYE",
+  "HIGH",
+  "LOW"
+ ],
+ "LID": [
+  "EYE"
+ ],
+ "PATCH": [
+  "BRIAR",
+  "CABBAGE",
+  "EYE",
+  "PUMPKIN"
+ ],
+ "SHADOW": [
+  "EYE"
+ ],
+ "SIGHT": [
+  "EYE",
+  "OVER"
+ ],
+ "WITNESS": [
+  "EYE"
+ ],
+ "MASK": [
+  "FACE",
+  "GAS",
+  "SKI",
+  "SLEEP"
+ ],
+ "PAINT": [
+  "FACE",
+  "FINGER",
+  "OIL",
+  "SPRAY"
+ ],
+ "PLAY": [
+  "FAIR",
+  "HORSE",
+  "SCREEN",
+  "SWORD",
+  "TRIPLE",
+  "WORD"
+ ],
+ "TALE": [
+  "FAIRY",
+  "FOLK"
+ ],
+ "GUY": [
+  "FALL"
+ ],
+ "WELL": [
+  "FARE",
+  "INK",
+  "STAIR"
+ ],
+ "WORKER": [
+  "FARM"
+ ],
+ "DUSTER": [
+  "FEATHER"
+ ],
+ "WEIGHT": [
+  "FEATHER",
+  "LIGHT",
+  "OVER",
+  "PAPER"
+ ],
+ "STOCK": [
+  "FEED"
+ ],
+ "TERMINAL": [
+  "FERRY"
+ ],
+ "PITCH": [
+  "FEVER"
+ ],
+ "GOAL": [
+  "FIELD"
+ ],
+ "MOUSE": [
+  "CHURCH",
+  "FIELD",
+  "HOUSE"
+ ],
+ "SONG": [
+  "FIGHT",
+  "FOLK",
+  "LOVE",
+  "THEME",
+  "TORCH"
+ ],
+ "CABINET": [
+  "FILE"
+ ],
+ "NAIL": [
+  "FINGER",
+  "HANG",
+  "RUSTY",
+  "THUMB",
+  "TOE"
+ ],
+ "TIP": [
+  "FINGER",
+  "WING"
+ ],
+ "ARM": [
+  "FIRE",
+  "UNDER"
+ ],
+ "BRICK": [
+  "FIRE"
+ ],
+ "CRACKER": [
+  "FIRE",
+  "NUT",
+  "OYSTER"
+ ],
+ "DRILL": [
+  "DENTIST",
+  "FIRE",
+  "POWER"
+ ],
+ "ESCAPE": [
+  "FIRE"
+ ],
+ "FIGHTER": [
+  "FIRE"
+ ],
+ "HYDRANT": [
+  "FIRE"
+ ],
+ "POKER": [
+  "FIRE",
+  "FIREPLACE"
+ ],
+ "STARTER": [
+  "FIRE"
+ ],
+ "TRUCK": [
+  "DUMP",
+  "FIRE",
+  "FOOD",
+  "GARBAGE",
+  "MONSTER",
+  "PICKUP",
+  "TOW"
+ ],
+ "BASE": [
+  "FIRST",
+  "HOME",
+  "SECOND",
+  "WHEEL"
+ ],
+ "FRY": [
+  "FISH",
+  "FRENCH",
+  "WAFFLE"
+ ],
+ "HOOK": [
+  "COAT",
+  "CROCHET",
+  "FISH",
+  "LEFT"
+ ],
+ "TANK": [
+  "FISH",
+  "FUEL",
+  "GAS",
+  "SEPTIC",
+  "SHARK",
+  "THINK"
+ ],
+ "POST": [
+  "FLAG",
+  "GATE",
+  "GOAL",
+  "GUIDE",
+  "LAMP",
+  "OUT",
+  "SIGN"
+ ],
+ "STAFF": [
+  "FLAG"
+ ],
+ "BULB": [
+  "FLASH",
+  "LIGHT"
+ ],
+ "FLOOD": [
+  "FLASH"
+ ],
+ "MOB": [
+  "FLASH"
+ ],
+ "CIRCUS": [
+  "FLEA"
+ ],
+ "ATTENDANT": [
+  "FLIGHT"
+ ],
+ "DECK": [
+  "FLIGHT",
+  "POOP",
+  "SUN",
+  "TAPE"
+ ],
+ "PLAN": [
+  "FLIGHT",
+  "FLOOR",
+  "GAME",
+  "MASTER"
+ ],
+ "CHART": [
+  "BAR",
+  "FLIP",
+  "FLOW",
+  "PIE",
+  "SEATING",
+  "STAR"
+ ],
+ "PLAIN": [
+  "FLOOD"
+ ],
+ "SACK": [
+  "FLOUR"
+ ],
+ "PAPER": [
+  "FLY",
+  "NEWS",
+  "NOTE",
+  "RICE",
+  "SAND",
+  "SCRATCH",
+  "TISSUE",
+  "TOILET",
+  "TRACING",
+  "WALL",
+  "WAX"
+ ],
+ "SWATTER": [
+  "FLY"
+ ],
+ "RUBBER": [
+  "FOAM"
+ ],
+ "LORE": [
+  "FOLK"
+ ],
+ "BANK": [
+  "BLOOD",
+  "DATA",
+  "FOOD",
+  "PIGGY",
+  "RIVER",
+  "SNOW"
+ ],
+ "GEAR": [
+  "FOOT"
+ ],
+ "LOCKER": [
+  "FOOT"
+ ],
+ "LOOSE": [
+  "FOOT"
+ ],
+ "BID": [
+  "FOR",
+  "OUT"
+ ],
+ "EVER": [
+  "FOR"
+ ],
+ "GET": [
+  "FOR"
+ ],
+ "GIVE": [
+  "FOR"
+ ],
+ "SAKE": [
+  "FOR",
+  "KEEP",
+  "NAME"
+ ],
+ "TUNE": [
+  "FOR"
+ ],
+ "KNOX": [
+  "FORT"
+ ],
+ "COOKIE": [
+  "FORTUNE",
+  "SMART",
+  "SUGAR"
+ ],
+ "HUNTER": [
+  "FORTUNE",
+  "GHOST",
+  "HEAD"
+ ],
+ "HOME": [
+  "FOSTER",
+  "MOBILE",
+  "MOTOR",
+  "STARTER"
+ ],
+ "TROT": [
+  "FOX",
+  "TURKEY"
+ ],
+ "LANCE": [
+  "FREE"
+ ],
+ "STYLE": [
+  "FREE",
+  "HAIR",
+  "LIFE"
+ ],
+ "THROW": [
+  "FREE"
+ ],
+ "PAGE": [
+  "FRONT",
+  "HOME",
+  "WEB"
+ ],
+ "BAT": [
+  "FRUIT"
+ ],
+ "PUNCH": [
+  "FRUIT",
+  "HOLE",
+  "SUCKER"
+ ],
+ "SALAD": [
+  "CHICKEN",
+  "EGG",
+  "FRUIT",
+  "POTATO",
+  "TUNA"
+ ],
+ "BROWNIE": [
+  "FUDGE"
+ ],
+ "SUNDAE": [
+  "FUDGE"
+ ],
+ "STEAM": [
+  "FULL"
+ ],
+ "RAISER": [
+  "FUND"
+ ],
+ "CHANGER": [
+  "GAME"
+ ],
+ "SHOW": [
+  "FLOOR",
+  "GAME",
+  "PUPPET",
+  "QUIZ",
+  "RADIO",
+  "ROAD",
+  "SIDE",
+  "SLIDE",
+  "TALK"
+ ],
+ "PLANK": [
+  "GANG"
+ ],
+ "GNOME": [
+  "GARDEN"
+ ],
+ "HOSE": [
+  "GARDEN"
+ ],
+ "SHIFT": [
+  "GEAR",
+  "NIGHT",
+  "STICK"
+ ],
+ "WRITER": [
+  "GHOST",
+  "SONG"
+ ],
+ "ALE": [
+  "GINGER"
+ ],
+ "SNAP": [
+  "GINGER"
+ ],
+ "GUIDE": [
+  "GIRL"
+ ],
+ "BLOWER": [
+  "GLASS",
+  "LEAF",
+  "SNOW",
+  "WHISTLE"
+ ],
+ "CEILING": [
+  "GLASS"
+ ],
+ "SLIPPER": [
+  "GLASS"
+ ],
+ "TROTTER": [
+  "GLOBE"
+ ],
+ "COMPARTMENT": [
+  "GLOVE"
+ ],
+ "FATHER": [
+  "GOD",
+  "GRAND",
+  "STEP"
+ ],
+ "MOTHER": [
+  "GOD",
+  "GRAND",
+  "STEP"
+ ],
+ "SEND": [
+  "GOD"
+ ],
+ "DIGGER": [
+  "GOLD"
+ ],
+ "MEDAL": [
+  "GOLD",
+  "SILVER"
+ ],
+ "RUSH": [
+  "GOLD",
+  "SUGAR"
+ ],
+ "CART": [
+  "GOLF"
+ ],
+ "TEE": [
+  "GOLF"
+ ],
+ "BUMP": [
+  "GOOSE",
+  "SPEED"
+ ],
+ "CANYON": [
+  "GRAND"
+ ],
+ "DAUGHTER": [
+  "GRAND",
+  "STEP"
+ ],
+ "PARENT": [
+  "GRAND"
+ ],
+ "SON": [
+  "GRAND",
+  "STEP"
+ ],
+ "JUICE": [
+  "GRAPE",
+  "TOMATO"
+ ],
+ "VINE": [
+  "GRAPE"
+ ],
+ "HOPPER": [
+  "GRASS"
+ ],
+ "ROOTS": [
+  "GRASS"
+ ],
+ "SKIRT": [
+  "GRASS",
+  "HULA",
+  "MINI",
+  "PENCIL"
+ ],
+ "TRAIN": [
+  "BULLET",
+  "FREIGHT",
+  "GRAVY",
+  "SUBWAY",
+  "WAGON"
+ ],
+ "MONKEY": [
+  "GREASE",
+  "SPIDER"
+ ],
+ "TEA": [
+  "GREEN",
+  "HERBAL",
+  "HIGH",
+  "ICED",
+  "SWEET"
+ ],
+ "THUMB": [
+  "GREEN"
+ ],
+ "HOG": [
+  "GROUND",
+  "HEDGE",
+  "ROAD",
+  "WART"
+ ],
+ "CHAT": [
+  "GROUP"
+ ],
+ "THINK": [
+  "GROUP"
+ ],
+ "RAIL": [
+  "GUARD",
+  "HAND"
+ ],
+ "STAR": [
+  "GOLD",
+  "GUEST",
+  "MOVIE",
+  "NORTH",
+  "POP",
+  "ROCK",
+  "SHOOTING",
+  "SUPER"
+ ],
+ "FOWL": [
+  "GUINEA"
+ ],
+ "PIG": [
+  "GUINEA"
+ ],
+ "SOLO": [
+  "GUITAR"
+ ],
+ "METAL": [
+  "GUN",
+  "SCRAP",
+  "SHEET"
+ ],
+ "POWDER": [
+  "GUN"
+ ],
+ "SLINGER": [
+  "GUN"
+ ],
+ "RAT": [
+  "GYM",
+  "LAB",
+  "MALL",
+  "MUSK",
+  "PACK"
+ ],
+ "MARY": [
+  "HAIL"
+ ],
+ "DO": [
+  "HAIR"
+ ],
+ "DRESSER": [
+  "HAIR"
+ ],
+ "STER": [
+  "HAM"
+ ],
+ "BRAKE": [
+  "HAND"
+ ],
+ "CUFF": [
+  "HAND"
+ ],
+ "HELD": [
+  "HAND"
+ ],
+ "MADE": [
+  "HAND",
+  "HOME",
+  "MAN"
+ ],
+ "MIRROR": [
+  "HAND"
+ ],
+ "SHAKE": [
+  "HAND",
+  "MILK",
+  "PROTEIN"
+ ],
+ "SOME": [
+  "HAND",
+  "WHOLE"
+ ],
+ "WRITING": [
+  "HAND"
+ ],
+ "BOILED": [
+  "HARD",
+  "SOFT"
+ ],
+ "TRICK": [
+  "HAT",
+  "MAGIC"
+ ],
+ "MOTH": [
+  "HAWK"
+ ],
+ "LOFT": [
+  "HAY"
+ ],
+ "FIRST": [
+  "HEAD"
+ ],
+ "QUARTERS": [
+  "HEAD"
+ ],
+ "START": [
+  "HEAD",
+  "JUMP"
+ ],
+ "STRONG": [
+  "HEAD"
+ ],
+ "BURN": [
+  "HEART",
+  "RAZOR",
+  "ROPE",
+  "SIDE",
+  "SUN",
+  "WIND"
+ ],
+ "FELT": [
+  "HEART"
+ ],
+ "THROB": [
+  "HEART"
+ ],
+ "WARMING": [
+  "HEART"
+ ],
+ "LAMP": [
+  "DESK",
+  "HEAT",
+  "LAVA",
+  "STREET",
+  "TABLE"
+ ],
+ "SHIELD": [
+  "HEAT",
+  "WIND"
+ ],
+ "RISE": [
+  "HIGH",
+  "SUN"
+ ],
+ "TIDE": [
+  "HIGH",
+  "RIP"
+ ],
+ "HIKE": [
+  "HITCH"
+ ],
+ "MIND": [
+  "HIVE",
+  "MASTER"
+ ],
+ "MOM": [
+  "HOCKEY"
+ ],
+ "PUCK": [
+  "HOCKEY"
+ ],
+ "RINK": [
+  "HOCKEY",
+  "ICE"
+ ],
+ "WILD": [
+  "HOG"
+ ],
+ "SEASON": [
+  "HOLIDAY"
+ ],
+ "BODY": [
+  "HOME"
+ ],
+ "BREW": [
+  "HOME"
+ ],
+ "COMING": [
+  "HOME",
+  "UP"
+ ],
+ "MAKER": [
+  "HOME",
+  "LABEL",
+  "LAW",
+  "MATCH",
+  "MONEY",
+  "RAIN",
+  "WATCH"
+ ],
+ "STEAD": [
+  "HOME"
+ ],
+ "TEAM": [
+  "HOME"
+ ],
+ "BADGER": [
+  "HONEY"
+ ],
+ "BUN": [
+  "HONEY"
+ ],
+ "COMB": [
+  "HONEY"
+ ],
+ "DEW": [
+  "HONEY"
+ ],
+ "SUCKLE": [
+  "HONEY"
+ ],
+ "WINK": [
+  "HOOD"
+ ],
+ "RADISH": [
+  "HORSE"
+ ],
+ "FUDGE": [
+  "HOT"
+ ],
+ "GUEST": [
+  "HOUSE"
+ ],
+ "HOLD": [
+  "HOUSE",
+  "STRONG"
+ ],
+ "KEY": [
+  "HOTEL",
+  "HOUSE",
+  "LOW",
+  "MASTER",
+  "OFF",
+  "PIANO",
+  "ROOM",
+  "SKELETON"
+ ],
+ "WIFE": [
+  "HOUSE",
+  "TROPHY"
+ ],
+ "BERG": [
+  "ICE"
+ ],
+ "BUCKET": [
+  "ICE"
+ ],
+ "CUBE": [
+  "ICE",
+  "SUGAR"
+ ],
+ "FISHING": [
+  "ICE"
+ ],
+ "SKATE": [
+  "ICE",
+  "ROLLER"
+ ],
+ "TRAY": [
+  "ICE"
+ ],
+ "WINE": [
+  "ICE",
+  "RED",
+  "WHITE"
+ ],
+ "CLAD": [
+  "IRON"
+ ],
+ "ORE": [
+  "IRON"
+ ],
+ "HAMMER": [
+  "JACK",
+  "SLEDGE"
+ ],
+ "RABBIT": [
+  "JACK"
+ ],
+ "PACKED": [
+  "JAM"
+ ],
+ "SESSION": [
+  "JAM"
+ ],
+ "DONUT": [
+  "JELLY"
+ ],
+ "LAG": [
+  "JET"
+ ],
+ "HUNT": [
+  "JOB",
+  "MAN",
+  "TREASURE",
+  "WITCH"
+ ],
+ "ROPE": [
+  "JUMP",
+  "TIGHT",
+  "TOW",
+  "VELVET"
+ ],
+ "GYM": [
+  "JUNGLE"
+ ],
+ "DOM": [
+  "KING"
+ ],
+ "SINK": [
+  "COUNTER",
+  "HEAT",
+  "KITCHEN"
+ ],
+ "DEEP": [
+  "KNEE"
+ ],
+ "BUG": [
+  "BED",
+  "FIRE",
+  "JITTER",
+  "JUNE",
+  "LADY",
+  "LIGHTNING",
+  "LITTER",
+  "LOVE",
+  "STOMACH"
+ ],
+ "LUCK": [
+  "LADY",
+  "POT"
+ ],
+ "CHOP": [
+  "LAMB"
+ ],
+ "SHADE": [
+  "LAMP",
+  "WINDOW"
+ ],
+ "LADY": [
+  "LAND",
+  "LUNCH"
+ ],
+ "LORD": [
+  "LAND"
+ ],
+ "CHANGE": [
+  "LANE",
+  "LOOSE",
+  "POCKET"
+ ],
+ "SPUR": [
+  "LARK"
+ ],
+ "MINUTE": [
+  "LAST"
+ ],
+ "STRAW": [
+  "LAST"
+ ],
+ "SUPPER": [
+  "LAST"
+ ],
+ "ABIDING": [
+  "LAW"
+ ],
+ "PENCIL": [
+  "LEAD"
+ ],
+ "SINGER": [
+  "LEAD",
+  "OPERA"
+ ],
+ "ADE": [
+  "LEMON"
+ ],
+ "SQUEEZER": [
+  "LEMON"
+ ],
+ "ZEST": [
+  "LEMON"
+ ],
+ "JACKET": [
+  "LIFE",
+  "STRAIGHT",
+  "YELLOW"
+ ],
+ "LONG": [
+  "LIFE"
+ ],
+ "RAFT": [
+  "LIFE"
+ ],
+ "SPAN": [
+  "LIFE",
+  "WING"
+ ],
+ "STRIKE": [
+  "LIGHTNING",
+  "METEOR"
+ ],
+ "BACKER": [
+  "LINE"
+ ],
+ "HEART": [
+  "LION",
+  "SWEET"
+ ],
+ "TAMER": [
+  "LION"
+ ],
+ "PRICE": [
+  "LIST",
+  "SALE"
+ ],
+ "DICE": [
+  "LOADED"
+ ],
+ "QUESTION": [
+  "LOADED"
+ ],
+ "JAW": [
+  "LOCK"
+ ],
+ "CABIN": [
+  "LOG"
+ ],
+ "JAM": [
+  "LOG",
+  "PAPER",
+  "TOE",
+  "TRAFFIC"
+ ],
+ "ALIKE": [
+  "LOOK"
+ ],
+ "CANNON": [
+  "LOOSE",
+  "WATER"
+ ],
+ "NEST": [
+  "LOVE"
+ ],
+ "ECLIPSE": [
+  "LUNAR"
+ ],
+ "MODULE": [
+  "LUNAR"
+ ],
+ "HOUR": [
+  "LUNCH",
+  "MAGIC",
+  "RUSH"
+ ],
+ "CARPET": [
+  "MAGIC",
+  "RED"
+ ],
+ "MARKER": [
+  "MAGIC"
+ ],
+ "MUSHROOM": [
+  "MAGIC"
+ ],
+ "WAND": [
+  "MAGIC"
+ ],
+ "SERVICE": [
+  "MAID",
+  "ROOM"
+ ],
+ "COP": [
+  "MALL"
+ ],
+ "HANDLE": [
+  "MAN",
+  "PAN"
+ ],
+ "KIND": [
+  "MAN"
+ ],
+ "SYRUP": [
+  "MAPLE"
+ ],
+ "MALLOW": [
+  "MARSH"
+ ],
+ "SCOPE": [
+  "MICRO"
+ ],
+ "AIR": [
+  "MID"
+ ],
+ "TERM": [
+  "MID"
+ ],
+ "JUG": [
+  "MILK"
+ ],
+ "WEED": [
+  "MILK",
+  "SEA",
+  "TUMBLE"
+ ],
+ "SWEEPER": [
+  "MINE"
+ ],
+ "JULEP": [
+  "MINT"
+ ],
+ "IMAGE": [
+  "MIRROR"
+ ],
+ "BOSS": [
+  "MOB"
+ ],
+ "CLIP": [
+  "MONEY",
+  "PAPER",
+  "TIE"
+ ],
+ "BUSINESS": [
+  "MONKEY"
+ ],
+ "WRENCH": [
+  "MONKEY"
+ ],
+ "BEAM": [
+  "MOON",
+  "SUN",
+  "TRACTOR"
+ ],
+ "SHINE": [
+  "MOON",
+  "SHOE",
+  "SUN"
+ ],
+ "EARTH": [
+  "MOTHER"
+ ],
+ "TONGUE": [
+  "MOTHER"
+ ],
+ "PICTURE": [
+  "MOTION"
+ ],
+ "CADE": [
+  "MOTOR"
+ ],
+ "CYCLE": [
+  "MOTOR"
+ ],
+ "FLAP": [
+  "MUD"
+ ],
+ "PUPPY": [
+  "MUD"
+ ],
+ "CLOUD": [
+  "MUSHROOM",
+  "STORM",
+  "THUNDER"
+ ],
+ "VIDEO": [
+  "MUSIC"
+ ],
+ "FILE": [
+  "NAIL"
+ ],
+ "POLISH": [
+  "NAIL"
+ ],
+ "BRACE": [
+  "NECK"
+ ],
+ "YEAR": [
+  "NEW"
+ ],
+ "ANCHOR": [
+  "NEWS"
+ ],
+ "CAST": [
+  "NEWS",
+  "OUT",
+  "OVER",
+  "PLASTER"
+ ],
+ "FLASH": [
+  "NEWS"
+ ],
+ "REEL": [
+  "NEWS"
+ ],
+ "CRAWLER": [
+  "NIGHT"
+ ],
+ "GOWN": [
+  "NIGHT"
+ ],
+ "HAWK": [
+  "NIGHT",
+  "SEA",
+  "WAR"
+ ],
+ "MARE": [
+  "NIGHT"
+ ],
+ "BLEED": [
+  "NOSE"
+ ],
+ "DIVE": [
+  "NOSE",
+  "SKY",
+  "SWAN"
+ ],
+ "JOB": [
+  "DAY",
+  "INSIDE",
+  "NOSE",
+  "ODD",
+  "PAINT"
+ ],
+ "WORTHY": [
+  "NOTE"
+ ],
+ "MEG": [
+  "NUT"
+ ],
+ "LINER": [
+  "OCEAN"
+ ],
+ "VIEW": [
+  "OCEAN"
+ ],
+ "SHOOT": [
+  "OFF",
+  "PHOTO"
+ ],
+ "SHORE": [
+  "LAKE",
+  "OFF",
+  "SEA"
+ ],
+ "WHITE": [
+  "OFF"
+ ],
+ "SLICK": [
+  "OIL"
+ ],
+ "BRANCH": [
+  "OLIVE"
+ ],
+ "GLASSES": [
+  "OPERA",
+  "SUN"
+ ],
+ "FORM": [
+  "ORDER"
+ ],
+ "COME": [
+  "OUT",
+  "OVER"
+ ],
+ "FIT": [
+  "OUT",
+  "TIGHT"
+ ],
+ "GROWN": [
+  "OUT"
+ ],
+ "LAST": [
+  "OUT"
+ ],
+ "LAW": [
+  "OUT"
+ ],
+ "LIER": [
+  "OUT"
+ ],
+ "LOOK": [
+  "OUT",
+  "OVER"
+ ],
+ "RAGE": [
+  "OUT",
+  "ROAD"
+ ],
+ "RIDER": [
+  "OUT"
+ ],
+ "SMART": [
+  "OUT",
+  "STREET"
+ ],
+ "SPOKEN": [
+  "OUT",
+  "SOFT"
+ ],
+ "MITT": [
+  "OVEN"
+ ],
+ "COAT": [
+  "LAB",
+  "OVER",
+  "PEA",
+  "RAIN",
+  "SUGAR",
+  "TOP",
+  "TRENCH",
+  "TURN",
+  "UNDER",
+  "WAIST",
+  "WINTER"
+ ],
+ "DRAW": [
+  "OVER"
+ ],
+ "DUE": [
+  "OVER"
+ ],
+ "HEAR": [
+  "OVER"
+ ],
+ "LAP": [
+  "OVER"
+ ],
+ "SEAS": [
+  "OVER"
+ ],
+ "TURNER": [
+  "PAGE"
+ ],
+ "KILLER": [
+  "PAIN"
+ ],
+ "PIZZA": [
+  "PAN"
+ ],
+ "MILL": [
+  "PAPER",
+  "PEPPER",
+  "RUMOR",
+  "SAW",
+  "STEEL",
+  "TREAD",
+  "WATER",
+  "WIND"
+ ],
+ "TIGER": [
+  "PAPER"
+ ],
+ "TRAIL": [
+  "PAPER"
+ ],
+ "PANTS": [
+  "PARACHUTE",
+  "SMARTY",
+  "SNOW",
+  "SWEAT"
+ ],
+ "BENCH": [
+  "PARK",
+  "WORK"
+ ],
+ "RANGER": [
+  "PARK"
+ ],
+ "LOT": [
+  "PARKING"
+ ],
+ "METER": [
+  "PARKING"
+ ],
+ "FINDER": [
+  "PATH",
+  "RANGE"
+ ],
+ "COCK": [
+  "PEA"
+ ],
+ "POD": [
+  "PEA"
+ ],
+ "BRITTLE": [
+  "PEANUT"
+ ],
+ "BUTTER": [
+  "PEANUT"
+ ],
+ "PAL": [
+  "PEN"
+ ],
+ "PUSHER": [
+  "PENCIL"
+ ],
+ "SHARPENER": [
+  "PENCIL"
+ ],
+ "LOAFER": [
+  "PENNY"
+ ],
+ "PINCHER": [
+  "PENNY"
+ ],
+ "MINT": [
+  "PEPPER"
+ ],
+ "BOOTH": [
+  "PHONE",
+  "PHOTO",
+  "TICKET"
+ ],
+ "FINISH": [
+  "PHOTO"
+ ],
+ "POCKET": [
+  "AIR",
+  "DEEP",
+  "HIP",
+  "PICK"
+ ],
+ "BLANKET": [
+  "ELECTRIC",
+  "PICNIC",
+  "SADDLE",
+  "SECURITY",
+  "WET"
+ ],
+ "PERFECT": [
+  "PICTURE"
+ ],
+ "CRUST": [
+  "PIE",
+  "PIZZA"
+ ],
+ "STY": [
+  "PIG"
+ ],
+ "CONE": [
+  "PINE",
+  "SNOW",
+  "TRAFFIC",
+  "WAFFLE"
+ ],
+ "NEEDLE": [
+  "PINE"
+ ],
+ "SALMON": [
+  "PINK"
+ ],
+ "SLIP": [
+  "PINK"
+ ],
+ "CLEANER": [
+  "PIPE"
+ ],
+ "BULL": [
+  "PIT"
+ ],
+ "BLACK": [
+  "PITCH"
+ ],
+ "FORK": [
+  "PITCH",
+  "SALAD"
+ ],
+ "CRASH": [
+  "PLANE"
+ ],
+ "WRIGHT": [
+  "PLAY"
+ ],
+ "WATCH": [
+  "BIRD",
+  "NEIGHBORHOOD",
+  "NIGHT",
+  "POCKET",
+  "SMART",
+  "STOP",
+  "WHALE",
+  "WRIST"
+ ],
+ "BLANK": [
+  "POINT"
+ ],
+ "IVY": [
+  "POISON"
+ ],
+ "OAK": [
+  "POISON"
+ ],
+ "PILL": [
+  "BITTER",
+  "POISON",
+  "SLEEPING",
+  "SUGAR"
+ ],
+ "DOT": [
+  "POLKA"
+ ],
+ "CUE": [
+  "POOL"
+ ],
+ "NOODLE": [
+  "POOL"
+ ],
+ "QUIZ": [
+  "POP"
+ ],
+ "FOLIO": [
+  "PORT"
+ ],
+ "SCRIPT": [
+  "POST"
+ ],
+ "KEG": [
+  "POWDER"
+ ],
+ "WAR": [
+  "PRICE",
+  "WORLD"
+ ],
+ "MONEY": [
+  "PRIZE"
+ ],
+ "READ": [
+  "PROOF"
+ ],
+ "PASTRY": [
+  "PUFF"
+ ],
+ "SPICE": [
+  "PUMPKIN"
+ ],
+ "FAT": [
+  "PUPPY"
+ ],
+ "LOVE": [
+  "PUPPY"
+ ],
+ "FINAL": [
+  "QUARTER"
+ ],
+ "FIX": [
+  "QUICK"
+ ],
+ "SAND": [
+  "QUICK"
+ ],
+ "SILVER": [
+  "QUICK"
+ ],
+ "HUTCH": [
+  "RABBIT"
+ ],
+ "BOOT": [
+  "COWBOY",
+  "RAIN",
+  "SKI",
+  "SNOW"
+ ],
+ "FOREST": [
+  "RAIN"
+ ],
+ "TROUT": [
+  "RAINBOW"
+ ],
+ "DRESSING": [
+  "RANCH",
+  "SALAD"
+ ],
+ "RACE": [
+  "ARMS",
+  "BOAT",
+  "DRAG",
+  "FOOT",
+  "HORSE",
+  "RAT",
+  "RELAY",
+  "SACK"
+ ],
+ "BLADE": [
+  "RAZOR",
+  "ROLLER",
+  "SHOULDER"
+ ],
+ "CLAM": [
+  "RAZOR"
+ ],
+ "ONLY": [
+  "READ"
+ ],
+ "LABEL": [
+  "RECORD"
+ ],
+ "PLAYER": [
+  "RECORD"
+ ],
+ "HOT": [
+  "PIPING",
+  "RED",
+  "WHITE"
+ ],
+ "VELVET": [
+  "RED"
+ ],
+ "KNOT": [
+  "REEF",
+  "TOP"
+ ],
+ "SHARK": [
+  "REEF",
+  "TIGER"
+ ],
+ "PITCHER": [
+  "RELIEF"
+ ],
+ "COOKER": [
+  "RICE"
+ ],
+ "PUDDING": [
+  "RICE"
+ ],
+ "SHARE": [
+  "RIDE",
+  "TIME"
+ ],
+ "LEADER": [
+  "RING"
+ ],
+ "CORD": [
+  "RIP"
+ ],
+ "KILL": [
+  "ROAD"
+ ],
+ "MAP": [
+  "ROAD",
+  "SITE",
+  "TREASURE"
+ ],
+ "WARRIOR": [
+  "ROAD"
+ ],
+ "BARON": [
+  "ROBBER"
+ ],
+ "BOTTOM": [
+  "ROCK"
+ ],
+ "LOBSTER": [
+  "ROCK"
+ ],
+ "FUEL": [
+  "ROCKET"
+ ],
+ "LAUNCHER": [
+  "ROCKET"
+ ],
+ "SCIENCE": [
+  "ROCKET"
+ ],
+ "COASTER": [
+  "ROLLER"
+ ],
+ "DERBY": [
+  "ROLLER"
+ ],
+ "TEMPERATURE": [
+  "ROOM"
+ ],
+ "LADDER": [
+  "CORPORATE",
+  "ROPE",
+  "STEP"
+ ],
+ "BUSH": [
+  "ROSE"
+ ],
+ "DUCK": [
+  "RUBBER"
+ ],
+ "STAMP": [
+  "RUBBER",
+  "TIME"
+ ],
+ "VALVE": [
+  "SAFETY"
+ ],
+ "PINK": [
+  "SALMON"
+ ],
+ "LAKE": [
+  "SALT"
+ ],
+ "MARSH": [
+  "SALT"
+ ],
+ "SHAKER": [
+  "SALT"
+ ],
+ "BLAST": [
+  "SAND"
+ ],
+ "CASTLE": [
+  "SAND"
+ ],
+ "DOLLAR": [
+  "SAND"
+ ],
+ "CROW": [
+  "SCARE"
+ ],
+ "BUS": [
+  "SCHOOL"
+ ],
+ "FICTION": [
+  "SCIENCE"
+ ],
+ "HEAP": [
+  "SCRAP"
+ ],
+ "SAVER": [
+  "SCREEN"
+ ],
+ "GULL": [
+  "SEA"
+ ],
+ "LION": [
+  "SEA"
+ ],
+ "TURTLE": [
+  "SEA"
+ ],
+ "WARRANT": [
+  "SEARCH"
+ ],
+ "FINALE": [
+  "SEASON"
+ ],
+ "TICKET": [
+  "SEASON"
+ ],
+ "PUPPET": [
+  "FINGER",
+  "HAND",
+  "SHADOW",
+  "SOCK"
+ ],
+ "SHIFTER": [
+  "SHAPE"
+ ],
+ "BAIT": [
+  "SHARK"
+ ],
+ "SHOOTER": [
+  "SHARP"
+ ],
+ "SHEARER": [
+  "SHEEP"
+ ],
+ "SHOCK": [
+  "SHELL"
+ ],
+ "SHAPE": [
+  "SHIP"
+ ],
+ "WRECK": [
+  "SHIP",
+  "TRAIN"
+ ],
+ "SLEEVE": [
+  "SHIRT"
+ ],
+ "RANGE": [
+  "SHOOTING"
+ ],
+ "WORN": [
+  "SHOP"
+ ],
+ "LEAVE": [
+  "SHORE"
+ ],
+ "CALLER": [
+  "SHOT"
+ ],
+ "PUT": [
+  "SHOT"
+ ],
+ "WEDDING": [
+  "SHOTGUN"
+ ],
+ "CURTAIN": [
+  "SHOWER"
+ ],
+ "BAY": [
+  "SICK"
+ ],
+ "SADDLE": [
+  "SIDE"
+ ],
+ "SEER": [
+  "SIGHT"
+ ],
+ "LANGUAGE": [
+  "SIGN"
+ ],
+ "FLARE": [
+  "SIGNAL",
+  "SOLAR"
+ ],
+ "SCREEN": [
+  "SILK",
+  "SMOKE",
+  "SUN",
+  "TOUCH"
+ ],
+ "LINING": [
+  "SILVER"
+ ],
+ "SPOON": [
+  "DESSERT",
+  "GREASY",
+  "SILVER",
+  "SOUP",
+  "TABLE",
+  "TEA"
+ ],
+ "VISIT": [
+  "SITE"
+ ],
+ "LARK": [
+  "SKY"
+ ],
+ "SCRAPER": [
+  "SKY"
+ ],
+ "DUNK": [
+  "SLAM"
+ ],
+ "BEAUTY": [
+  "SLEEPING"
+ ],
+ "RULE": [
+  "SLIDE"
+ ],
+ "MACHINE": [
+  "SLOT"
+ ],
+ "COOK": [
+  "SLOW"
+ ],
+ "MOTION": [
+  "SLOW"
+ ],
+ "POKE": [
+  "SLOW"
+ ],
+ "FUND": [
+  "SLUSH"
+ ],
+ "SIGNAL": [
+  "SMOKE"
+ ],
+ "DRAGON": [
+  "SNAP"
+ ],
+ "ANGEL": [
+  "FALLEN",
+  "GUARDIAN",
+  "SNOW"
+ ],
+ "DRIFT": [
+  "SNOW"
+ ],
+ "GLOBE": [
+  "SNOW"
+ ],
+ "MOBILE": [
+  "SNOW"
+ ],
+ "PLOW": [
+  "SNOW"
+ ],
+ "OPERA": [
+  "SOAP"
+ ],
+ "SUDS": [
+  "SOAP"
+ ],
+ "DRAWER": [
+  "SOCK"
+ ],
+ "CAN": [
+  "SODA",
+  "TIN",
+  "TRASH",
+  "TUNA"
+ ],
+ "FOUNTAIN": [
+  "SODA"
+ ],
+ "DRINK": [
+  "SOFT"
+ ],
+ "TOUCH": [
+  "SOFT"
+ ],
+ "PANEL": [
+  "SOLAR"
+ ],
+ "SYSTEM": [
+  "SOLAR",
+  "SPRINKLER"
+ ],
+ "ANT": [
+  "SOLDIER"
+ ],
+ "FLIGHT": [
+  "SOLO"
+ ],
+ "KITCHEN": [
+  "SOUP"
+ ],
+ "AGE": [
+  "SPACE",
+  "STONE",
+  "WRECK"
+ ],
+ "HEATER": [
+  "SPACE"
+ ],
+ "WESTERN": [
+  "SPAGHETTI"
+ ],
+ "DIAL": [
+  "SPEED",
+  "SUN"
+ ],
+ "LIMIT": [
+  "SPEED"
+ ],
+ "LEVEL": [
+  "SPLIT"
+ ],
+ "SECOND": [
+  "SPLIT"
+ ],
+ "TAN": [
+  "SPRAY",
+  "SUN"
+ ],
+ "BOK": [
+  "SPRING"
+ ],
+ "CHICKEN": [
+  "SPRING"
+ ],
+ "LOADED": [
+  "SPRING"
+ ],
+ "COACH": [
+  "STAGE"
+ ],
+ "FRIGHT": [
+  "STAGE"
+ ],
+ "BY": [
+  "STAND"
+ ],
+ "STILL": [
+  "STAND"
+ ],
+ "CROSSED": [
+  "STAR"
+ ],
+ "GAZE": [
+  "STAR"
+ ],
+ "GAZER": [
+  "STAR"
+ ],
+ "STRUCK": [
+  "STAR",
+  "THUNDER"
+ ],
+ "ENGINE": [
+  "STEAM"
+ ],
+ "PUNK": [
+  "STEAM"
+ ],
+ "ROLLER": [
+  "STEAM"
+ ],
+ "BROTHER": [
+  "STEP"
+ ],
+ "SISTER": [
+  "STEP"
+ ],
+ "RAY": [
+  "STING"
+ ],
+ "BROKER": [
+  "STOCK"
+ ],
+ "PILE": [
+  "STOCK",
+  "WOOD"
+ ],
+ "COLD": [
+  "BITTER",
+  "ICE",
+  "STONE"
+ ],
+ "HENGE": [
+  "STONE"
+ ],
+ "MASON": [
+  "STONE"
+ ],
+ "PIGEON": [
+  "STOOL"
+ ],
+ "GAP": [
+  "STOP"
+ ],
+ "ARROW": [
+  "BROKEN",
+  "POISON",
+  "STRAIGHT"
+ ],
+ "POLL": [
+  "STRAW"
+ ],
+ "BLONDE": [
+  "STRAWBERRY"
+ ],
+ "MALL": [
+  "STRIP"
+ ],
+ "SEARCH": [
+  "STRIP"
+ ],
+ "MARINE": [
+  "SUB"
+ ],
+ "LOAF": [
+  "SUGAR"
+ ],
+ "PLUM": [
+  "SUGAR"
+ ],
+ "DRESS": [
+  "EVENING",
+  "HEAD",
+  "PARTY",
+  "SUN",
+  "WEDDING"
+ ],
+ "ROOF": [
+  "FLAT",
+  "RAISE",
+  "SHINGLE",
+  "SUN",
+  "THATCH",
+  "TIN"
+ ],
+ "SHIRT": [
+  "DRESS",
+  "HAIR",
+  "NIGHT",
+  "POLO",
+  "SWEAT",
+  "TEE",
+  "UNDER"
+ ],
+ "STAKE": [
+  "SWEEP"
+ ],
+ "PEA": [
+  "SWEET"
+ ],
+ "MEET": [
+  "SWIM",
+  "TRACK"
+ ],
+ "STATE": [
+  "SWING"
+ ],
+ "SALT": [
+  "BATH",
+  "EPSOM",
+  "ROCK",
+  "SEA",
+  "TABLE"
+ ],
+ "TENNIS": [
+  "TABLE"
+ ],
+ "PULL": [
+  "TAFFY",
+  "TRACTOR"
+ ],
+ "ALONG": [
+  "TAG"
+ ],
+ "FEATHER": [
+  "TAIL"
+ ],
+ "GATER": [
+  "TAIL"
+ ],
+ "MEASURE": [
+  "TAPE"
+ ],
+ "HEEL": [
+  "TAR"
+ ],
+ "CAB": [
+  "TAXI"
+ ],
+ "KETTLE": [
+  "TEA"
+ ],
+ "ROSE": [
+  "DESERT",
+  "TEA",
+  "WILD"
+ ],
+ "ELBOW": [
+  "TENNIS"
+ ],
+ "CITY": [
+  "TENT"
+ ],
+ "PEG": [
+  "TENT"
+ ],
+ "TUBE": [
+  "INNER",
+  "TEST",
+  "TOOTHPASTE"
+ ],
+ "BARE": [
+  "THREAD"
+ ],
+ "PILLOW": [
+  "THROW"
+ ],
+ "TACK": [
+  "THUMB"
+ ],
+ "CLAP": [
+  "THUNDER"
+ ],
+ "STUB": [
+  "TICKET"
+ ],
+ "DYE": [
+  "TIE"
+ ],
+ "LILY": [
+  "TIGER"
+ ],
+ "LIPPED": [
+  "TIGHT"
+ ],
+ "WAD": [
+  "TIGHT"
+ ],
+ "WOLF": [
+  "GRAY",
+  "LONE",
+  "SHE",
+  "TIMBER"
+ ],
+ "LAPSE": [
+  "TIME"
+ ],
+ "FOIL": [
+  "TIN"
+ ],
+ "TOE": [
+  "CAMEL",
+  "HAMMER",
+  "PIGEON",
+  "TIP"
+ ],
+ "PASTE": [
+  "TOMATO",
+  "TOOTH"
+ ],
+ "DEAF": [
+  "TONE"
+ ],
+ "TWISTER": [
+  "TONGUE"
+ ],
+ "KIT": [
+  "TOOL"
+ ],
+ "FAIRY": [
+  "TOOTH"
+ ],
+ "BANANA": [
+  "TOP"
+ ],
+ "BRASS": [
+  "TOP"
+ ],
+ "NOTCH": [
+  "TOP"
+ ],
+ "SECRET": [
+  "TOP"
+ ],
+ "SOIL": [
+  "TOP"
+ ],
+ "BEARER": [
+  "TORCH"
+ ],
+ "FOLK": [
+  "TOWN"
+ ],
+ "POODLE": [
+  "TOY"
+ ],
+ "SOLDIER": [
+  "TOY"
+ ],
+ "RECORD": [
+  "TRACK",
+  "WORLD"
+ ],
+ "TRAILER": [
+  "TRACTOR"
+ ],
+ "BLAZER": [
+  "TRAIL"
+ ],
+ "HITCH": [
+  "TRAILER"
+ ],
+ "SHOOTING": [
+  "TRAP"
+ ],
+ "CHEST": [
+  "TREASURE"
+ ],
+ "TROVE": [
+  "TREASURE"
+ ],
+ "CROWN": [
+  "TRIPLE"
+ ],
+ "JUMP": [
+  "BROAD",
+  "BUNGEE",
+  "HIGH",
+  "LONG",
+  "SKI",
+  "TRIPLE"
+ ],
+ "SOCK": [
+  "TUBE",
+  "WIND"
+ ],
+ "MELT": [
+  "TUNA"
+ ],
+ "BASTER": [
+  "TURKEY"
+ ],
+ "PIKE": [
+  "TURN"
+ ],
+ "STILE": [
+  "TURN"
+ ],
+ "DOVE": [
+  "TURTLE"
+ ],
+ "DINNER": [
+  "TV"
+ ],
+ "STROLLER": [
+  "UMBRELLA"
+ ],
+ "SCORE": [
+  "UNDER"
+ ],
+ "STUDY": [
+  "UNDER"
+ ],
+ "TOW": [
+  "UNDER"
+ ],
+ "WORLD": [
+  "UNDER"
+ ],
+ "BRINGING": [
+  "UP"
+ ],
+ "GRADE": [
+  "UP"
+ ],
+ "RISING": [
+  "UP"
+ ],
+ "ROAR": [
+  "UP"
+ ],
+ "SCALE": [
+  "UP"
+ ],
+ "BASIN": [
+  "WASH"
+ ],
+ "BALLOON": [
+  "WATER"
+ ],
+ "BOTTLE": [
+  "WATER",
+  "WINE"
+ ],
+ "BUFFALO": [
+  "WATER"
+ ],
+ "COLOR": [
+  "WATER"
+ ],
+ "LOGGED": [
+  "WATER"
+ ],
+ "MELON": [
+  "WATER"
+ ],
+ "SHED": [
+  "WATER",
+  "WOOD"
+ ],
+ "LENGTH": [
+  "WAVE"
+ ],
+ "MUSEUM": [
+  "WAX"
+ ],
+ "LAY": [
+  "WAY"
+ ],
+ "WARD": [
+  "WAY"
+ ],
+ "BEATEN": [
+  "WEATHER"
+ ],
+ "VANE": [
+  "WEATHER"
+ ],
+ "WHACKER": [
+  "WEED"
+ ],
+ "LIFTER": [
+  "WEIGHT"
+ ],
+ "LOSS": [
+  "WEIGHT"
+ ],
+ "GERM": [
+  "WHEAT"
+ ],
+ "BARROW": [
+  "WHEEL"
+ ],
+ "ELEPHANT": [
+  "WHITE"
+ ],
+ "LIE": [
+  "WHITE"
+ ],
+ "NOISE": [
+  "WHITE"
+ ],
+ "WHEAT": [
+  "WHOLE"
+ ],
+ "GOOSE": [
+  "WILD"
+ ],
+ "CHIME": [
+  "WIND"
+ ],
+ "PANE": [
+  "WINDOW"
+ ],
+ "SILL": [
+  "WINDOW"
+ ],
+ "CELLAR": [
+  "WINE"
+ ],
+ "TASTING": [
+  "WINE"
+ ],
+ "WONDERLAND": [
+  "WINTER"
+ ],
+ "TAP": [
+  "WIRE"
+ ],
+ "DOCTOR": [
+  "WITCH"
+ ],
+ "HAZEL": [
+  "WITCH"
+ ],
+ "SPIDER": [
+  "WOLF"
+ ],
+ "CHUCK": [
+  "WOOD"
+ ],
+ "PECKER": [
+  "WOOD"
+ ],
+ "FORCE": [
+  "WORK"
+ ],
+ "SERIES": [
+  "WORLD"
+ ],
+ "CROSSING": [
+  "ZEBRA"
+ ],
+ "ON": [
+  "CARRY",
+  "LOG",
+  "TURN"
+ ],
+ "FOX": [
+  "ARCTIC",
+  "DESERT",
+  "RED",
+  "SILVER",
+  "SLY"
+ ],
+ "GOAT": [
+  "BILLY",
+  "MOUNTAIN",
+  "NANNY"
+ ],
+ "ARMY": [
+  "MAN",
+  "ONE",
+  "SALVATION",
+  "TERRACOTTA"
+ ],
+ "BAKER": [
+  "BREAD"
+ ],
+ "FENCE": [
+  "CHAIN",
+  "ELECTRIC",
+  "PICKET",
+  "SNOW"
+ ],
+ "ICE": [
+  "BLACK",
+  "DRY",
+  "SHAVED",
+  "THIN"
+ ],
+ "KING": [
+  "LION"
+ ],
+ "LAB": [
+  "COMPUTER",
+  "CRIME",
+  "SCIENCE"
+ ],
+ "RAIN": [
+  "ACID",
+  "FREEZING"
+ ]
+}
