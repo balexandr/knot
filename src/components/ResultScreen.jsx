@@ -14,8 +14,13 @@ function tripletSquareState(tState) {
 export default function ResultScreen({
   puzzle,
   tripletStates,
+  knotState,
+  hasKnot,
   puzzleNumber,
   solvedCount,
+  totalPieces,
+  won,
+  perfect,
   generateShareText,
   stats,
   winPct,
@@ -23,8 +28,6 @@ export default function ResultScreen({
   onViewLeaderboard,
 }) {
   const [copied, setCopied] = useState(false);
-  const totalTriplets = puzzle.triplets.length;
-  const won = solvedCount === totalTriplets;
   const shareText = generateShareText();
 
   useEffect(() => {
@@ -58,10 +61,12 @@ export default function ResultScreen({
 
         <div className={styles.topSection}>
           <div className={styles.emoji}>
-            {won ? <IconTrophy /> : solvedCount >= 2 ? <IconThumbsUp /> : <IconMoon />}
+            {perfect ? <IconTrophy /> : won || solvedCount >= 2 ? <IconThumbsUp /> : <IconMoon />}
           </div>
           <h2 className={styles.headline}>
-            {won ? 'Untangled!' : solvedCount > 0 ? `${solvedCount}/${totalTriplets} solved` : 'Better luck tomorrow'}
+            {hasKnot
+              ? perfect ? 'Perfectly tied!' : won ? 'Knot tied!' : solvedCount > 0 ? `${solvedCount}/${totalPieces} solved` : 'Better luck tomorrow'
+              : won ? 'Untangled!' : solvedCount > 0 ? `${solvedCount}/${totalPieces} solved` : 'Better luck tomorrow'}
           </h2>
           <p className={styles.puzzleNum}>Knot #{puzzleNumber}</p>
         </div>
@@ -70,6 +75,12 @@ export default function ResultScreen({
           {tripletStates.map((t, i) => (
             <IconResultSquare key={i} state={tripletSquareState(t)} />
           ))}
+          {hasKnot && (
+            <>
+              <span className={styles.squareArrow}>➜</span>
+              <IconResultSquare state={tripletSquareState(knotState)} />
+            </>
+          )}
         </div>
 
         <div className={styles.answers}>
@@ -86,6 +97,17 @@ export default function ResultScreen({
               </div>
             );
           })}
+          {hasKnot && (
+            <div className={`${styles.answerRow} ${styles.knotRow} ${knotState.solved ? styles.answerSolved : styles.answerFailed}`}>
+              <div className={styles.answerClues}>
+                <span className={styles.knotLabel}>Knot</span>
+                {puzzle.triplets.map(t => (
+                  <span key={t.answer} className={styles.answerClue}>{t.answer}</span>
+                ))}
+              </div>
+              <span className={styles.answerWord}>+{puzzle.knot}</span>
+            </div>
+          )}
         </div>
 
         <div className={styles.statsRow}>
@@ -120,7 +142,7 @@ export default function ResultScreen({
           {copied ? <><IconCheckmark /> Copied to clipboard</> : <><IconShare /> Share</>}
         </button>
 
-        {won && (
+        {perfect && (
           <button className={styles.leaderboardBtn} onClick={onViewLeaderboard}>
             <IconLeaderboard size={16} /> View today's leaderboard
           </button>

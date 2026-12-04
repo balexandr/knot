@@ -1,5 +1,5 @@
 // Knot's own definition of what counts as winning: total guesses used
-// across all three triplets on a perfect clear, lower is better
+// across every piece (3 strands + the Knot on knot days) on a perfect clear, lower is better
 // (matches the 'asc' sort_direction seeded for 'knot' in
 // leaderboard_games). App.jsx only offers this when every triplet was
 // actually solved (not just resolved) — a run with any failed triplet

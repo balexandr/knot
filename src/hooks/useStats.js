@@ -8,7 +8,7 @@ function getDefaultStats() {
     gamesWon: 0,
     currentStreak: 0,
     maxStreak: 0,
-    distribution: { 0: 0, 1: 0, 2: 0, 3: 0 },
+    distribution: { 0: 0, 1: 0, 2: 0, 3: 0, 4: 0 },
     lastCompletedDate: null,
   };
 }
@@ -35,10 +35,11 @@ function isConsecutiveDay(dateA, dateB) {
 export function useStats() {
   const [stats, setStats] = useState(loadStats);
 
-  const recordGame = useCallback((dateKey, solvedCount, totalTriplets) => {
+  // solvedCount = pieces solved (strands + Knot). won is decided by the
+  // caller: tying the Knot on knot days, all 3 triplets on older days.
+  const recordGame = useCallback((dateKey, solvedCount, won) => {
     setStats((prev) => {
       if (prev.lastCompletedDate === dateKey) return prev;
-      const won = solvedCount === totalTriplets;
       const next = { ...prev, distribution: { ...prev.distribution } };
       next.gamesPlayed += 1;
       next.lastCompletedDate = dateKey;

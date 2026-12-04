@@ -29,14 +29,14 @@ export default function StatsScreen({ stats, winPct, onClose }) {
           </div>
         </div>
 
-        <h3 className={styles.distTitle}>Triplets Solved</h3>
+        <h3 className={styles.distTitle}>Pieces Solved</h3>
         <div className={styles.distribution}>
-          {[3, 2, 1, 0].map((n) => {
+          {[4, 3, 2, 1, 0].map((n) => {
             const count = stats.distribution[n] || 0;
             const pct = Math.round((count / maxDist) * 100);
             return (
               <div key={n} className={styles.distRow}>
-                <span className={styles.distLabel}>{n}/3</span>
+                <span className={styles.distLabel}>{n}/4</span>
                 <div className={styles.barTrack}>
                   <div
                     className={styles.bar}

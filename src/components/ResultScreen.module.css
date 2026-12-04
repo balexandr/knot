@@ -85,6 +85,25 @@
 }
 
 /* ── Answer breakdown ── */
+.squareArrow {
+  font-size: 0.9rem;
+  color: var(--text-dim);
+  align-self: center;
+}
+
+.knotRow {
+  border-width: 1.5px;
+}
+
+.knotLabel {
+  font-size: 0.66rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  margin-right: 0.2rem;
+}
+
 .answers {
   display: flex;
   flex-direction: column;

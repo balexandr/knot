@@ -1,0 +1,303 @@
+.wrap {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: -0.5rem;
+}
+
+/* ── Ropes from the 3 strand cards down into the Knot ── */
+.ropes {
+  width: 100%;
+  height: 44px;
+  overflow: visible;
+}
+
+.rope {
+  fill: none;
+  stroke-width: 4;
+  stroke-linecap: round;
+  transition: stroke 0.4s, opacity 0.4s, stroke-dasharray 0.4s;
+}
+
+.rope0 { stroke: var(--accent); }
+.rope1 { stroke: var(--accent-2); }
+.rope2 { stroke: var(--accent-3); }
+
+.ropeLoose {
+  opacity: 0.25;
+  stroke-dasharray: 3 6;
+}
+
+.ropeSolved { opacity: 0.95; }
+
+.ropeMissed {
+  opacity: 0.35;
+  stroke-dasharray: 10 5;
+}
+
+/* ── Card ── */
+.card {
+  width: 100%;
+  border-radius: var(--radius-lg);
+  border: 1.5px solid var(--border);
+  padding: 1rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 3px 10px rgba(0, 0, 0, 0.3);
+  transition: border-color 0.3s, background 0.3s, opacity 0.3s;
+}
+
+.locked {
+  background: var(--surface);
+  opacity: 0.7;
+  border-style: dashed;
+}
+
+.open {
+  background:
+    radial-gradient(120% 80% at 50% 0%, var(--accent-subtle) 0%, transparent 60%),
+    var(--surface);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-subtle), 0 0 24px var(--accent-glow), var(--shadow-md);
+}
+
+.solved {
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.05) 0%, transparent 40%), var(--correct-subtle);
+  border-color: var(--correct);
+}
+
+.failed {
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.05) 0%, transparent 40%), var(--wrong-subtle);
+  border-color: rgba(226, 84, 46, 0.45);
+}
+
+.shaking { animation: shake 0.45s ease; }
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-5px); }
+  40% { transform: translateX(5px); }
+  60% { transform: translateX(-3px); }
+  80% { transform: translateX(3px); }
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.title {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--accent);
+  line-height: 1.1;
+}
+
+.solved .title { color: var(--correct); }
+.failed .title { color: var(--wrong); }
+
+.sub {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+/* ── Knot glyph ── */
+.glyph {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+}
+
+.glyph path {
+  fill: none;
+  stroke-width: 3.2;
+  stroke-linecap: round;
+  transition: d 0.6s ease;
+}
+
+.glyph0 { stroke: var(--accent); }
+.glyph1 { stroke: var(--accent-2); }
+.glyph2 { stroke: var(--accent-3); }
+
+.glyphCore {
+  fill: var(--surface-elevated);
+  stroke: var(--border-hover);
+  stroke-width: 1.5;
+  transition: transform 0.5s cubic-bezier(.34, 1.56, .64, 1), fill 0.3s;
+  transform-origin: 20px 20px;
+  transform: scale(0.6);
+}
+
+.glyphTied .glyphCore {
+  fill: var(--correct);
+  stroke: var(--correct);
+  transform: scale(1);
+}
+
+.glyphTied {
+  animation: cinch 0.6s cubic-bezier(.34, 1.56, .64, 1);
+}
+
+@keyframes cinch {
+  0% { transform: scale(1) rotate(0); }
+  45% { transform: scale(0.8) rotate(-12deg); }
+  100% { transform: scale(1) rotate(0); }
+}
+
+/* ── Clues (the strand answers) ── */
+.clues {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.slot0 { --slot: var(--accent); }
+.slot1 { --slot: var(--accent-2); }
+.slot2 { --slot: var(--accent-3); }
+
+.clue {
+  background: linear-gradient(160deg, var(--surface-elevated) 0%, color-mix(in srgb, var(--surface-elevated) 78%, black) 100%);
+  border: 1px solid var(--border-hover);
+  border-left: 2.5px solid var(--slot);
+  border-radius: var(--radius-sm);
+  padding: 0.3rem 0.65rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: 0.05em;
+  min-width: 2.6rem;
+  text-align: center;
+}
+
+.clueHidden {
+  color: var(--text-dim);
+  border-style: dashed;
+  border-left-style: solid;
+  background: rgba(0, 0, 0, 0.15);
+}
+
+.clueMissed {
+  color: var(--text-secondary);
+}
+
+.plus {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-dim);
+  margin: 0 0.1rem;
+}
+
+.blank {
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  min-width: 2.5rem;
+  text-align: center;
+  padding: 0.3rem 0.65rem;
+  border-radius: var(--radius-sm);
+  color: var(--text-dim);
+  border: 1px dashed var(--border-hover);
+  background: rgba(0, 0, 0, 0.15);
+}
+
+.solved .blank {
+  color: var(--correct);
+  border: 1px solid var(--correct);
+  background: var(--correct-subtle);
+}
+
+.failed .blank {
+  color: var(--wrong);
+  border: 1px solid rgba(226, 84, 46, 0.4);
+  background: var(--wrong-subtle);
+}
+
+.compounds {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.compound {
+  font-size: 0.78rem;
+  letter-spacing: 0.03em;
+  color: var(--correct);
+  opacity: 0.85;
+}
+
+.failed .compound { color: var(--wrong); opacity: 0.7; }
+
+.wrongGuesses {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.wrongGuess {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.78rem;
+  color: var(--wrong);
+  opacity: 0.8;
+  letter-spacing: 0.03em;
+  text-decoration: line-through;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.input {
+  width: 100%;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hover);
+  border-radius: var(--radius-md);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 0.7rem 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  outline: none;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+.input::placeholder {
+  color: var(--text-dim);
+  text-transform: none;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.input:focus {
+  border-color: var(--accent);
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.25), 0 0 0 3px var(--accent-subtle);
+}
+
+.submitBtn {
+  background: linear-gradient(160deg, var(--accent-hover) 0%, var(--accent) 100%);
+  color: #241a10;
+  border-radius: var(--radius-md);
+  padding: 0.65rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25), 0 2px 6px rgba(0, 0, 0, 0.3);
+  transition: transform 0.1s, opacity 0.15s;
+}
+
+.submitBtn:hover:not(:disabled) { transform: translateY(-1px); }
+.submitBtn:disabled { opacity: 0.3; cursor: not-allowed; }
+
+@media (prefers-reduced-motion: reduce) {
+  .glyphTied, .shaking { animation: none; }
+}

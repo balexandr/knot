@@ -13,6 +13,7 @@ export default function TripletCard({
   onSelect,
   maxGuesses,
   slotIndex = 0,
+  hideMissed = false,
 }) {
   const [inputValue, setInputValue] = useState('');
   const inputRef = useRef(null);
@@ -64,15 +65,11 @@ export default function TripletCard({
         ))}
         <span className={styles.plus}>+</span>
         <span className={styles.blank}>
-          {tState.solved
-            ? triplet.answer
-            : tState.failed
-            ? triplet.answer
-            : '?'}
+          {tState.solved || (tState.failed && !hideMissed) ? triplet.answer : '?'}
         </span>
       </div>
 
-      {(tState.solved || tState.failed) && (
+      {(tState.solved || (tState.failed && !hideMissed)) && (
         <div className={styles.compounds}>
           {triplet.clues.map((clue) => (
             <span key={clue} className={styles.compound}>

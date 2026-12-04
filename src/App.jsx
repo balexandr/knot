@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { useGameState } from './hooks/useGameState';
 import { useStats } from './hooks/useStats';
 import TripletCard from './components/TripletCard';
+import KnotCard from './components/KnotCard';
 import ResultScreen from './components/ResultScreen';
 import HowToPlay from './components/HowToPlay';
 import StatsScreen from './components/StatsScreen';
@@ -23,13 +24,22 @@ export default function App() {
     puzzleNumber,
     dateKey,
     tripletStates,
+    knotState,
+    hasKnot,
+    knotIdx,
+    knotOpen,
     gameStatus,
     initialized,
     shakingIdx,
     activeIdx,
     solvedCount,
+    totalPieces,
+    perfect,
+    won,
+    allPieceStates,
     elapsedSecondsAtWin,
     submitGuess,
+    submitKnotGuess,
     selectTriplet,
     generateShareText,
     maxGuesses,
@@ -58,10 +68,10 @@ export default function App() {
 
   useEffect(() => {
     if (gameStatus === 'done') {
-      recordGame(dateKey, solvedCount, puzzle.triplets.length);
+      recordGame(dateKey, solvedCount, won);
       recordTodayShare('knot', dateKey, generateShareText());
-      if (solvedCount === puzzle.triplets.length) recordHistory('knot', 'won', toLeaderboardScore(tripletStates, elapsedSecondsAtWin).scoreDisplay);
-      else recordHistory('knot', 'lost', `${solvedCount}/${puzzle.triplets.length} solved`);
+      if (won) recordHistory('knot', 'won', perfect ? toLeaderboardScore(allPieceStates, elapsedSecondsAtWin).scoreDisplay : `${solvedCount}/${totalPieces} solved`);
+      else recordHistory('knot', 'lost', `${solvedCount}/${totalPieces} solved`);
       const t = setTimeout(() => setShowResult(true), 600);
       return () => clearTimeout(t);
     }
@@ -70,12 +80,12 @@ export default function App() {
   // Auto-opens the leaderboard (initials prompt included) a beat after
   // a qualifying perfect clear, instead of making the player click
   // "today's leaderboard" to find out they made the cut. Only a
-  // perfect clear (every triplet actually solved, not just resolved)
-  // counts as a win here, same bar useStats.js already uses.
+  // perfect clear (every piece actually solved, Knot included on knot
+  // days, not just resolved) makes the board.
   useEffect(() => {
-    if (gameStatus !== 'done' || solvedCount !== puzzle?.triplets.length) return;
+    if (gameStatus !== 'done' || !perfect) return;
     const t = setTimeout(() => {
-      const pending = toLeaderboardScore(tripletStates, elapsedSecondsAtWin);
+      const pending = toLeaderboardScore(allPieceStates, elapsedSecondsAtWin);
       fetchTodayBoard('knot', dateKey).then((board) => {
         if (!board.config) return;
         if (findMyRow('knot', board.rows)) return;
@@ -176,7 +186,7 @@ export default function App() {
 
       <main className={styles.main}>
         <p className={styles.prompt}>
-          Find the word that follows all three
+          {hasKnot ? 'Solve 3 strands, then tie the knot' : 'Find the word that follows all three'}
         </p>
 
         <div className={styles.triplets}>
@@ -191,9 +201,24 @@ export default function App() {
               onSelect={() => selectTriplet(i)}
               maxGuesses={maxGuesses}
               slotIndex={i}
+              hideMissed={hasKnot && gameStatus === 'playing'}
             />
           ))}
         </div>
+
+        {hasKnot && (
+          <KnotCard
+            knot={puzzle.knot}
+            triplets={puzzle.triplets}
+            tripletStates={tripletStates}
+            knotState={knotState}
+            isActive={activeIdx === knotIdx}
+            isShaking={shakingIdx === knotIdx}
+            isOpen={knotOpen && gameStatus === 'playing'}
+            onSubmit={submitKnotGuess}
+            maxGuesses={maxGuesses}
+          />
+        )}
 
         {gameStatus === 'done' && !showResult && (
           <button className={styles.showResultBtn} onClick={() => setShowResult(true)}>
@@ -206,8 +231,13 @@ export default function App() {
         <ResultScreen
           puzzle={puzzle}
           tripletStates={tripletStates}
+          knotState={knotState}
+          hasKnot={hasKnot}
           puzzleNumber={puzzleNumber}
           solvedCount={solvedCount}
+          totalPieces={totalPieces}
+          won={won}
+          perfect={perfect}
           generateShareText={generateShareText}
           stats={stats}
           winPct={winPct}
@@ -222,8 +252,8 @@ export default function App() {
         <LeaderboardPanel
           dateKey={dateKey}
           pendingScore={
-            gameStatus === 'done' && solvedCount === puzzle.triplets.length
-              ? toLeaderboardScore(tripletStates, elapsedSecondsAtWin)
+            gameStatus === 'done' && perfect
+              ? toLeaderboardScore(allPieceStates, elapsedSecondsAtWin)
               : null
           }
           onClose={() => setShowLeaderboard(false)}

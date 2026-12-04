@@ -9,7 +9,7 @@ export default function HowToPlay({ onClose }) {
         <h2 className={styles.title}>How to Play</h2>
 
         <p className={styles.intro}>
-          Each day you get 3 word triplets. Find the single word that follows
+          Each day you get 3 strands. Find the single word that follows
           all three clues to make a compound word or common phrase.
         </p>
 
@@ -28,9 +28,16 @@ export default function HowToPlay({ onClose }) {
           </div>
         </div>
 
+        <p className={styles.intro}>
+          Then your 3 answers become the clues for <strong>the Knot</strong>.
+          Solved SNOW, FIRE and BASE? The Knot is <strong>BALL</strong>:
+          SNOWBALL, FIREBALL, BASEBALL.
+        </p>
+
         <ul className={styles.rules}>
-          <li>You have <strong>3 guesses</strong> per triplet</li>
-          <li>Solve all 3 to win</li>
+          <li>You have <strong>3 guesses</strong> per strand, and 3 for the Knot</li>
+          <li>Miss a strand and its Knot clue stays hidden, so solve all 3 for the full Knot</li>
+          <li>Tie the Knot to win. Solve all 4 for the leaderboard</li>
           <li>A new puzzle every day</li>
         </ul>
 
