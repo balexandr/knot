@@ -13,6 +13,7 @@ import { recordTodayShare, getCompletedTodayCount, buildShareAllText, copyToClip
 import { toLeaderboardScore } from './utils/leaderboardScore';
 import { fetchTodayBoard, findMyRow, wouldQualify } from './utils/leaderboard';
 import { IconCheckmark, IconShare, IconLeaderboard } from './components/Icons';
+import { recordHistory } from './lib/history';
 
 const HOW_TO_PLAY_KEY = 'knot-how-to-play-seen';
 
@@ -59,6 +60,8 @@ export default function App() {
     if (gameStatus === 'done') {
       recordGame(dateKey, solvedCount, puzzle.triplets.length);
       recordTodayShare('knot', dateKey, generateShareText());
+      if (solvedCount === puzzle.triplets.length) recordHistory('knot', 'won', toLeaderboardScore(tripletStates, elapsedSecondsAtWin).scoreDisplay);
+      else recordHistory('knot', 'lost', `${solvedCount}/${puzzle.triplets.length} solved`);
       const t = setTimeout(() => setShowResult(true), 600);
       return () => clearTimeout(t);
     }
