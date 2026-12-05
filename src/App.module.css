@@ -20,7 +20,6 @@
   position: sticky;
   top: 0;
   background: rgba(26, 20, 15, 0.88);
-  backdrop-filter: blur(12px);
   z-index: 10;
 }
 
@@ -60,8 +59,8 @@
 }
 
 .iconButton {
-  background: var(--surface);
-  border: 1px solid var(--border);
+  background: transparent;
+  border: 1px solid transparent;
   color: var(--text-secondary);
   border-radius: var(--radius-sm);
   width: 2.25rem;
@@ -99,8 +98,7 @@
 .prompt {
   font-size: 0.82rem;
   color: var(--text-dim);
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   font-weight: 600;
   align-self: flex-start;
 }
