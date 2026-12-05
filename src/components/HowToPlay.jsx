@@ -1,67 +1,65 @@
-import { IconClose, IconResultSquare } from './Icons';
+import { IconClose, IconCheckmark } from './Icons';
+import Tutorial from './Tutorial';
 import styles from './HowToPlay.module.css';
+
+// One answer completes all three clues.
+function OneWord() {
+  return (
+    <div className={styles.stack}>
+      {['TOOTH', 'HAIR', 'PAINT'].map((clue, i) => (
+        <div key={clue} className={styles.line}>
+          <span className={styles.chip}>{clue}</span>
+          <span className={styles.suffix} style={{ '--d': `${0.5 + i * 0.3}s` }}>BRUSH</span>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+// The three strand answers pull together into the Knot.
+function TieKnot() {
+  return (
+    <div className={styles.tie}>
+      <div className={styles.answers}>
+        {['SNOW', 'FIRE', 'BASE'].map((a, i) => (
+          <span key={a} className={`${styles.chip} ${styles.solvedChip}`} style={{ '--i': i - 1 }}>{a}</span>
+        ))}
+      </div>
+      <span className={styles.knot}>BALL</span>
+    </div>
+  );
+}
+
+// Miss, miss, hit.
+function Guesses() {
+  const rows = [
+    { word: 'COMB', ok: false },
+    { word: 'PAINT', ok: false },
+    { word: 'BRUSH', ok: true },
+  ];
+  return (
+    <div className={styles.stack}>
+      {rows.map((g, i) => (
+        <div key={g.word} className={`${styles.guess} ${g.ok ? styles.hit : styles.miss}`} style={{ '--d': `${0.3 + i * 0.7}s` }}>
+          <span>{g.word}</span>
+          <span className={styles.mark}>{g.ok ? <IconCheckmark size={14} /> : <IconClose size={12} />}</span>
+        </div>
+      ))}
+    </div>
+  );
+}
 
 // Rules for the puzzle being played: Meta Knot days (`knot` in the data)
 // or classic 3-triplet days.
 export default function HowToPlay({ hasKnot, onClose }) {
-  return (
-    <div className={styles.overlay} onClick={onClose}>
-      <div className={styles.modal} onClick={(e) => e.stopPropagation()}>
-        <button className={styles.closeBtn} onClick={onClose} aria-label="Close"><IconClose /></button>
-        <h2 className={styles.title}>How to Play</h2>
-
-        <p className={styles.intro}>
-          Each day you get 3 {hasKnot ? 'strands' : 'word triplets'}. Find the single word that follows
-          all three clues to make a compound word or common phrase.
-        </p>
-
-        <div className={styles.example}>
-          <div className={styles.exClues}>
-            <span className={styles.exClue}>TOOTH</span>
-            <span className={styles.exClue}>HAIR</span>
-            <span className={styles.exClue}>PAINT</span>
-          </div>
-          <div className={styles.exArrow}>+</div>
-          <div className={styles.exAnswer}>BRUSH</div>
-          <div className={styles.exWords}>
-            <span>TOOTHBRUSH</span>
-            <span>HAIRBRUSH</span>
-            <span>PAINTBRUSH</span>
-          </div>
-        </div>
-
-        {hasKnot && (
-          <p className={styles.intro}>
-            Then your 3 answers become the clues for <strong>the Knot</strong>.
-            Solved SNOW, FIRE and BASE? The Knot is <strong>BALL</strong>:
-            SNOWBALL, FIREBALL, BASEBALL.
-          </p>
-        )}
-
-        {hasKnot ? (
-          <ul className={styles.rules}>
-            <li>You have <strong>3 guesses</strong> per strand, and 3 for the Knot</li>
-            <li>Miss a strand and its Knot clue stays hidden, so solve all 3 for the full Knot</li>
-            <li>Tie the Knot to win. Solve all 4 for the leaderboard</li>
-            <li>A new puzzle every day</li>
-          </ul>
-        ) : (
-          <ul className={styles.rules}>
-            <li>You have <strong>3 guesses</strong> per triplet, in any order</li>
-            <li>Solve all 3 to win and make the leaderboard</li>
-            <li>A new puzzle every day</li>
-          </ul>
-        )}
-
-        <div className={styles.legend}>
-          <span><IconResultSquare state="first" /> First try</span>
-          <span><IconResultSquare state="second" /> Second try</span>
-          <span><IconResultSquare state="third" /> Third try</span>
-          <span><IconResultSquare state="missed" /> Missed</span>
-        </div>
-
-        <button className={styles.playBtn} onClick={onClose}>Got it, let's play</button>
-      </div>
-    </div>
-  );
+  const cards = [
+    { demo: <OneWord />, title: 'One word fits all three', text: 'Find the word that follows every clue.' },
+    hasKnot && { demo: <TieKnot />, title: 'Tie the Knot', text: "Your 3 answers become the Knot's clues." },
+    {
+      demo: <Guesses />,
+      title: 'Three guesses each',
+      text: hasKnot ? 'Tie the Knot to win. Solve all 4 for the leaderboard.' : 'Solve all 3 to win.',
+    },
+  ].filter(Boolean);
+  return <Tutorial cards={cards} onClose={onClose} />;
 }

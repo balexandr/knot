@@ -11,13 +11,13 @@ describe('HowToPlay', () => {
   it('explains the Meta Knot on knot days', () => {
     render(<HowToPlay hasKnot onClose={() => {}} />);
     expect(screen.getByText(/Tie the Knot to win/)).toBeTruthy();
-    expect(screen.getByText(/3 strands/)).toBeTruthy();
+    expect(screen.getByText(/Your 3 answers become the Knot's clues/)).toBeTruthy();
   });
 
   it('explains classic rules, with no Knot, on classic days', () => {
     const { container } = render(<HowToPlay hasKnot={false} onClose={() => {}} />);
     expect(screen.getByText(/Solve all 3 to win/)).toBeTruthy();
-    expect(screen.getByText(/3 word triplets/)).toBeTruthy();
+    expect(screen.getByText(/One word fits all three/)).toBeTruthy();
     expect(container.textContent).not.toMatch(/Knot/);
   });
 });
