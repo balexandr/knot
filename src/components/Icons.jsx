@@ -1,9 +1,8 @@
 // Small line-art icon set replacing emoji in Knot's UI. Matches the
 // 24x24 viewBox / stroke / currentColor style the rest of the suite
-// uses. Share text is NOT touched by this: generateShareText() in
-// useGameState.js builds the actual shared result string (🔗 header +
-// 🟢🟡🟠🔴 squares), plain text sent via SMS/clipboard, a custom icon
-// can't survive that trip, so it stays real Unicode there.
+// uses. Share text is NOT touched by this: buildShareText() in
+// lib/game.js builds the shared result string (🔗/🪢 header + 🟢🟡🟠🔴
+// squares). It is plain text sent via SMS/clipboard, so it stays Unicode.
 function base(props) {
   return { viewBox: '0 0 24 24', fill: 'none', xmlns: 'http://www.w3.org/2000/svg', 'aria-hidden': true, ...props };
 }

@@ -56,9 +56,9 @@ body {
   background-image:
     /* Warm lamplight glow, off-center like light on a workbench */
     radial-gradient(ellipse at 42% 30%, rgba(201, 138, 46, 0.11) 0%, transparent 55%),
-    /* Cool counter-glow, lower-right — the second rope strand's territory */
+    /* Cool counter-glow, lower-right: the second rope strand's territory */
     radial-gradient(ellipse at 62% 68%, rgba(59, 138, 134, 0.09) 0%, transparent 50%),
-    /* Twisted rope strand A — gold fiber */
+    /* Twisted rope strand A: gold fiber */
     repeating-linear-gradient(
       52deg,
       transparent 0px,
@@ -68,7 +68,7 @@ body {
       transparent 18.5px,
       transparent 34px
     ),
-    /* Twisted rope strand B — teal fiber, crossing the other way */
+    /* Twisted rope strand B: teal fiber, crossing the other way */
     repeating-linear-gradient(
       -52deg,
       transparent 0px,
@@ -108,7 +108,6 @@ body::after {
     radial-gradient(circle at 34px 34px, rgba(201, 138, 46, 0.05) 0%, transparent 60%);
   background-size: auto, auto, 34px 34px;
   z-index: 0;
-  pointer-events: none;
   animation: weaveBreath 9s ease-in-out infinite;
 }
 
@@ -131,38 +130,3 @@ button {
   outline: none;
 }
 
-@keyframes fadeIn {
-  from { opacity: 0; transform: translateY(8px); }
-  to   { opacity: 1; transform: translateY(0); }
-}
-
-@keyframes slideUp {
-  from { opacity: 0; transform: translateY(30px) scale(0.97); }
-  to   { opacity: 1; transform: translateY(0) scale(1); }
-}
-
-@keyframes fadeInOverlay {
-  from { opacity: 0; }
-  to   { opacity: 1; }
-}
-
-@keyframes bounceIn {
-  0%   { transform: scale(0.3); opacity: 0; }
-  50%  { transform: scale(1.05); }
-  70%  { transform: scale(0.95); }
-  100% { transform: scale(1); opacity: 1; }
-}
-
-@keyframes shake {
-  0%, 100% { transform: translateX(0); }
-  20%       { transform: translateX(-6px); }
-  40%       { transform: translateX(6px); }
-  60%       { transform: translateX(-4px); }
-  80%       { transform: translateX(4px); }
-}
-
-@keyframes popIn {
-  0%   { transform: scale(1); }
-  50%  { transform: scale(1.06); }
-  100% { transform: scale(1); }
-}

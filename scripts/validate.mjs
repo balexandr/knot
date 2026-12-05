@@ -1,6 +1,7 @@
 #!/usr/bin/env node
-// Checks every puzzle from --from on (default 2027-01-01) against the
-// generator's rules, and optionally that earlier days match a saved copy.
+// Checks every puzzle from --from on (default 2026-12-05, the first Meta
+// Knot day) against the generator's rules, and optionally that earlier days
+// match a saved copy.
 // Usage: node scripts/validate.mjs [--from=YYYY-MM-DD] [--before=path/to/old/puzzles.js]
 import { readFileSync } from 'fs';
 import { fileURLToPath, pathToFileURL } from 'url';
@@ -10,7 +11,7 @@ import puzzles from '../src/data/puzzles.js';
 const here = dirname(fileURLToPath(import.meta.url));
 const bank = JSON.parse(readFileSync(join(here, 'knot-bank.json'), 'utf8'));
 const arg = (k, d) => (process.argv.find((a) => a.startsWith(`--${k}=`)) || '').split('=')[1] || d;
-const FROM = arg('from', '2027-01-01');
+const FROM = arg('from', '2026-12-05');
 const fits = new Map();
 for (const [a, cs] of Object.entries(bank)) for (const c of cs) { if (!fits.has(c)) fits.set(c, new Set()); fits.get(c).add(a); }
 const ok = (c, a) => fits.get(c)?.has(a);

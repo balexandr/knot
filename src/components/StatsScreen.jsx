@@ -1,6 +1,8 @@
 import { IconClose } from './Icons';
 import styles from './StatsScreen.module.css';
 
+// Distribution rows are pieces solved: up to 4 on Meta Knot days, 3 on
+// classic days, so labels are plain counts rather than "n/4".
 export default function StatsScreen({ stats, winPct, onClose }) {
   const maxDist = Math.max(...Object.values(stats.distribution), 1);
 
@@ -36,7 +38,7 @@ export default function StatsScreen({ stats, winPct, onClose }) {
             const pct = Math.round((count / maxDist) * 100);
             return (
               <div key={n} className={styles.distRow}>
-                <span className={styles.distLabel}>{n}/4</span>
+                <span className={styles.distLabel}>{n}</span>
                 <div className={styles.barTrack}>
                   <div
                     className={styles.bar}

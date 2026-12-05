@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { useGameState } from './hooks/useGameState';
 import { useStats } from './hooks/useStats';
 import TripletCard from './components/TripletCard';
@@ -38,6 +38,8 @@ export default function App() {
     won,
     allPieceStates,
     elapsedSecondsAtWin,
+    recorded,
+    markRecorded,
     submitGuess,
     submitKnotGuess,
     selectTriplet,
@@ -45,7 +47,7 @@ export default function App() {
     maxGuesses,
   } = useGameState();
 
-  const { stats, winPct, recordGame } = useStats();
+  const { stats, winPct, recordGame } = useStats(dateKey);
 
   const [showHowToPlay, setShowHowToPlay] = useState(false);
   const [showStats, setShowStats] = useState(false);
@@ -67,44 +69,51 @@ export default function App() {
   };
 
   useEffect(() => {
-    if (gameStatus === 'done') {
-      recordGame(dateKey, solvedCount, won);
-      recordTodayShare('knot', dateKey, generateShareText());
-      if (won) recordHistory('knot', 'won', perfect ? toLeaderboardScore(allPieceStates, elapsedSecondsAtWin).scoreDisplay : `${solvedCount}/${totalPieces} solved`);
-      else recordHistory('knot', 'lost', `${solvedCount}/${totalPieces} solved`);
-      const t = setTimeout(() => setShowResult(true), 600);
-      return () => clearTimeout(t);
-    }
+    if (gameStatus !== 'done') return;
+    const t = setTimeout(() => setShowResult(true), 600);
+    return () => clearTimeout(t);
   }, [gameStatus]);
 
-  // Auto-opens the leaderboard (initials prompt included) a beat after
-  // a qualifying perfect clear, instead of making the player click
-  // "today's leaderboard" to find out they made the cut. Only a
-  // perfect clear (every piece actually solved, Knot included on knot
-  // days, not just resolved) makes the board.
+  // One-time end-of-game side effects. `recorded` is persisted with the
+  // game, so a reload of a finished day does not repeat them; the ref also
+  // covers StrictMode's double effect run.
+  const recordedFor = useRef(null);
   useEffect(() => {
-    if (gameStatus !== 'done' || !perfect) return;
+    if (gameStatus !== 'done' || recorded || recordedFor.current === dateKey) return;
+    recordedFor.current = dateKey;
+    recordGame(dateKey, solvedCount, won);
+    recordTodayShare('knot', dateKey, generateShareText());
+    const summary = `${solvedCount}/${totalPieces} solved`;
+    if (won) recordHistory('knot', 'won', perfect ? toLeaderboardScore(allPieceStates, elapsedSecondsAtWin).scoreDisplay : summary);
+    else recordHistory('knot', 'lost', summary);
+    markRecorded();
+  }, [gameStatus, recorded]);
+
+  // Auto-opens the leaderboard (initials prompt included) a beat after a
+  // qualifying perfect clear (every piece solved, Knot included on knot
+  // days), only right after finishing, not on a reload.
+  useEffect(() => {
+    if (gameStatus !== 'done' || !perfect || recordedFor.current !== dateKey) return;
     const t = setTimeout(() => {
       const pending = toLeaderboardScore(allPieceStates, elapsedSecondsAtWin);
       fetchTodayBoard('knot', dateKey).then((board) => {
         if (!board.config) return;
         if (findMyRow('knot', board.rows)) return;
-        if (wouldQualify(pending.score, board.rows, board.config)) {
-          setShowLeaderboard(true);
-        }
+        if (wouldQualify(pending.score, board.rows, board.config)) setShowLeaderboard(true);
       });
     }, 2000);
     return () => clearTimeout(t);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [gameStatus]);
+
+  // Day rolled over with the tab open: close the old day's panels.
+  useEffect(() => {
+    setShowResult(false);
+    setShowLeaderboard(false);
+  }, [dateKey]);
 
   useEffect(() => {
     setShareAllCount(getCompletedTodayCount(dateKey));
   }, [gameStatus, dateKey]);
-
-  const handleGuess = (text, tripletIdx) => {
-    submitGuess(text, tripletIdx);
-  };
 
   const handleShareAll = async () => {
     const text = buildShareAllText(dateKey);
@@ -137,7 +146,7 @@ export default function App() {
     </footer>
   );
 
-  const Logo = () => (
+  const logo = (
     <h1 className={styles.logo}>
       <GameLogo />
       <span className={styles.logoKnot}>Knot</span>
@@ -150,7 +159,7 @@ export default function App() {
     return (
       <div className={styles.container}>
         <header className={styles.header}>
-          <div className={styles.headerLeft}><Logo /></div>
+          <div className={styles.headerLeft}>{logo}</div>
         </header>
         <div className={styles.noPuzzle}>
           <p>No puzzle for today yet.</p>
@@ -165,7 +174,7 @@ export default function App() {
     <div className={styles.container}>
       <header className={styles.header}>
         <div className={styles.headerLeft}>
-          <Logo />
+          {logo}
           {puzzleNumber > 0 && <span className={styles.puzzleNumber}>#{puzzleNumber}</span>}
         </div>
         <div className={styles.headerRight}>
@@ -197,7 +206,7 @@ export default function App() {
               tState={tripletStates[i]}
               isActive={activeIdx === i}
               isShaking={shakingIdx === i}
-              onSubmit={(text) => handleGuess(text, i)}
+              onSubmit={(text) => submitGuess(text, i)}
               onSelect={() => selectTriplet(i)}
               maxGuesses={maxGuesses}
               slotIndex={i}
@@ -246,7 +255,7 @@ export default function App() {
         />
       )}
 
-      {showHowToPlay && <HowToPlay onClose={dismissHowToPlay} />}
+      {showHowToPlay && <HowToPlay hasKnot={hasKnot} onClose={dismissHowToPlay} />}
       {showStats && <StatsScreen stats={stats} winPct={winPct} onClose={() => setShowStats(false)} />}
       {showLeaderboard && (
         <LeaderboardPanel

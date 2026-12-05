@@ -176,3 +176,15 @@
 .playBtn:active {
   transform: translateY(0);
 }
+
+/* Keyframes live in this module so CSS Modules scopes them with the
+   animations above (global index.css keyframes would not match). */
+@keyframes fadeInOverlay {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px) scale(0.97); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}

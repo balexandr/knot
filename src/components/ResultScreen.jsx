@@ -1,15 +1,8 @@
 import { useState, useEffect } from 'react';
 import { IconClose, IconCheckmark, IconShare, IconResultSquare, IconTrophy, IconThumbsUp, IconMoon, IconLeaderboard } from './Icons';
 import { copyToClipboard } from '../utils/shareAll';
+import { pieceResult } from '../lib/game';
 import styles from './ResultScreen.module.css';
-
-function tripletSquareState(tState) {
-  if (tState.failed) return 'missed';
-  const wrong = tState.guesses.length - 1;
-  if (wrong === 0) return 'first';
-  if (wrong === 1) return 'second';
-  return 'third';
-}
 
 export default function ResultScreen({
   puzzle,
@@ -73,12 +66,12 @@ export default function ResultScreen({
 
         <div className={styles.squares}>
           {tripletStates.map((t, i) => (
-            <IconResultSquare key={i} state={tripletSquareState(t)} />
+            <IconResultSquare key={i} state={pieceResult(t)} />
           ))}
           {hasKnot && (
             <>
               <span className={styles.squareArrow}>➜</span>
-              <IconResultSquare state={tripletSquareState(knotState)} />
+              <IconResultSquare state={pieceResult(knotState)} />
             </>
           )}
         </div>
