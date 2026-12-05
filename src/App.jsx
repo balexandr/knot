@@ -15,6 +15,7 @@ import { toLeaderboardScore } from './utils/leaderboardScore';
 import { fetchTodayBoard, findMyRow, wouldQualify } from './utils/leaderboard';
 import { IconCheckmark, IconShare, IconLeaderboard } from './components/Icons';
 import { recordHistory } from './lib/history';
+import Presence from './components/Presence';
 
 const HOW_TO_PLAY_KEY = 'knot-how-to-play-seen';
 
@@ -236,7 +237,7 @@ export default function App() {
         )}
       </main>
 
-      {showResult && (
+      <Presence show={showResult}>{() => (
         <ResultScreen
           puzzle={puzzle}
           tripletStates={tripletStates}
@@ -253,11 +254,11 @@ export default function App() {
           onDismiss={() => setShowResult(false)}
           onViewLeaderboard={() => setShowLeaderboard(true)}
         />
-      )}
+      )}</Presence>
 
-      {showHowToPlay && <HowToPlay hasKnot={hasKnot} onClose={dismissHowToPlay} />}
-      {showStats && <StatsScreen stats={stats} winPct={winPct} onClose={() => setShowStats(false)} />}
-      {showLeaderboard && (
+      <Presence show={showHowToPlay}>{() => <HowToPlay hasKnot={hasKnot} onClose={dismissHowToPlay} />}</Presence>
+      <Presence show={showStats}>{() => <StatsScreen stats={stats} winPct={winPct} onClose={() => setShowStats(false)} />}</Presence>
+      <Presence show={showLeaderboard}>{() => (
         <LeaderboardPanel
           dateKey={dateKey}
           pendingScore={
@@ -267,7 +268,7 @@ export default function App() {
           }
           onClose={() => setShowLeaderboard(false)}
         />
-      )}
+      )}</Presence>
 
       {footer}
     </div>
