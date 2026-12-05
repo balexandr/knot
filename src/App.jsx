@@ -16,6 +16,7 @@ import { fetchTodayBoard, findMyRow, wouldQualify } from './utils/leaderboard';
 import { IconCheckmark, IconShare, IconLeaderboard } from './components/Icons';
 import { recordHistory } from './lib/history';
 import Presence from './components/Presence';
+import { haptic } from './utils/haptics';
 
 const HOW_TO_PLAY_KEY = 'knot-how-to-play-seen';
 
@@ -58,6 +59,9 @@ export default function App() {
   const [shareAllCopied, setShareAllCopied] = useState(false);
   const currentYear = new Date().getFullYear();
 
+  // Buzz on a wrong guess (Android; iOS skips it while the input has focus).
+  useEffect(() => { if (shakingIdx !== null) haptic('error'); }, [shakingIdx]);
+
   useEffect(() => {
     try {
       if (!localStorage.getItem(HOW_TO_PLAY_KEY)) setShowHowToPlay(true);
@@ -87,6 +91,7 @@ export default function App() {
     const summary = `${solvedCount}/${totalPieces} solved`;
     if (won) recordHistory('knot', 'won', perfect ? toLeaderboardScore(allPieceStates, elapsedSecondsAtWin).scoreDisplay : summary);
     else recordHistory('knot', 'lost', summary);
+    haptic(won ? 'success' : 'error');
     markRecorded();
   }, [gameStatus, recorded]);
 
