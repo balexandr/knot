@@ -78,7 +78,7 @@
   animation-delay: var(--d);
 }
 .mark { display: flex; }
-.miss { color: var(--wrong); background: var(--wrong-subtle); animation-name: miss; }
+.miss { color: #e67958; background: var(--wrong-subtle); animation-name: miss; }
 .hit { color: var(--correct); background: var(--correct-subtle); animation-name: hit; animation-timing-function: var(--ease-spring); }
 @keyframes miss {
   0% { opacity: 0; transform: none; }

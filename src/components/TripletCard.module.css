@@ -37,8 +37,8 @@
 .selectHint {
   font-size: 0.75rem;
   font-weight: 600;
-  color: var(--card-accent);
-  opacity: 0.75;
+  /* Tinted toward the text color so every slot's accent clears 4.5:1. */
+  color: color-mix(in srgb, var(--card-accent) 60%, var(--text));
   letter-spacing: 0.02em;
 }
 
@@ -186,7 +186,7 @@
   border-radius: var(--radius-md);
   color: var(--text);
   font-family: var(--font);
-  font-size: 0.95rem;
+  font-size: 1rem; /* 16px: iOS zooms on focus below this */
   font-weight: 600;
   padding: 0.7rem 0.9rem;
   text-transform: uppercase;
