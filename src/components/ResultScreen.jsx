@@ -3,6 +3,7 @@ import { IconClose, IconCheckmark, IconShare, IconResultSquare, IconTrophy, Icon
 import { copyToClipboard } from '../utils/shareAll';
 import { pieceResult } from '../lib/game';
 import styles from './ResultScreen.module.css';
+import { withLink } from '../utils/shareLink';
 
 export default function ResultScreen({
   puzzle,
@@ -37,7 +38,7 @@ export default function ResultScreen({
     // shown in the preview box below for manual copy/paste).
     if (navigator.share) {
       try {
-        await navigator.share({ text: shareText });
+        await navigator.share({ text: withLink(shareText) });
         return;
       } catch {
         // user cancelled the share sheet, or it errored, fall through to copy

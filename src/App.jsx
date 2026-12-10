@@ -18,6 +18,7 @@ import { recordHistory } from './lib/history';
 import Presence from './components/Presence';
 import { haptic } from './utils/haptics';
 import BugReport from './components/BugReport';
+import { withLink } from './utils/shareLink';
 
 const HOW_TO_PLAY_KEY = 'knot-how-to-play-seen';
 
@@ -126,7 +127,7 @@ export default function App() {
     const text = buildShareAllText(dateKey);
     if (!text) return;
     if (navigator.share) {
-      try { await navigator.share({ text }); return; } catch {}
+      try { await navigator.share({ text: withLink(text) }); return; } catch {}
     }
     await copyToClipboard(text);
     setShareAllCopied(true);
