@@ -4,6 +4,8 @@ import { copyToClipboard } from '../utils/shareAll';
 import { pieceResult } from '../lib/game';
 import styles from './ResultScreen.module.css';
 import { withLink } from '../utils/shareLink';
+import NextPuzzle from './NextPuzzle';
+import PlayNext from './PlayNext';
 
 export default function ResultScreen({
   puzzle,
@@ -131,6 +133,9 @@ export default function ResultScreen({
             ))}
           </div>
         </div>
+
+        <PlayNext current="knot" />
+        <NextPuzzle />
 
         <button className={`${styles.shareBtn} ${copied ? styles.copied : ''}`} onClick={handleShare}>
           {copied ? <><IconCheckmark /> Copied to clipboard</> : <><IconShare /> Share</>}
