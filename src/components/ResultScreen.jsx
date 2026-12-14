@@ -121,7 +121,7 @@ export default function ResultScreen({
           </div>
           <div className={styles.stat}>
             <span className={styles.statValue}>{stats.maxStreak}</span>
-            <span className={styles.statLabel}>Best</span>
+            <span className={styles.statLabel}>Best streak</span>
           </div>
         </div>
 

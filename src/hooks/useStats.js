@@ -1,4 +1,5 @@
 import { useState, useCallback, useEffect } from 'react';
+import { syncStats, mergeStats } from '../lib/statsSync';
 import { parseStats, applyGameResult, expireStreak, winPercent } from '../lib/stats';
 
 const STATS_KEY = 'knot-stats';
@@ -22,6 +23,21 @@ export function useStats(todayKey) {
       return next;
     });
   }, [todayKey]);
+
+  // Signed in: fold in this game's account history so streaks follow the
+  // player across devices (hub STATS_SYNC_DESIGN.md).
+  useEffect(() => {
+    let live = true;
+    syncStats('knot').then((server) => {
+      if (!live || !server) return;
+      setStats((prev) => {
+        const next = mergeStats(prev, server);
+        if (next !== prev) saveStats(next);
+        return next;
+      });
+    });
+    return () => { live = false; };
+  }, []);
 
   const recordGame = useCallback((dateKey, solvedCount, won) => {
     setStats((prev) => {
