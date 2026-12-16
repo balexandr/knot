@@ -19,7 +19,6 @@ import Presence from './components/Presence';
 import { haptic } from './utils/haptics';
 import BugReport from './components/BugReport';
 import { withLink } from './utils/shareLink';
-import { useShareAllCard } from './utils/useShareAllCard';
 
 const HOW_TO_PLAY_KEY = 'knot-how-to-play-seen';
 
@@ -124,9 +123,7 @@ export default function App() {
     setShareAllCount(getCompletedTodayCount(dateKey));
   }, [gameStatus, dateKey]);
 
-  const shareAllCard = useShareAllCard(dateKey, shareAllCount);
   const handleShareAll = async () => {
-    if (await shareAllCard.share()) return;
     const text = buildShareAllText(dateKey);
     if (!text) return;
     if (navigator.share) {
